@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-11-13T22:08:53.932Z",
+  "builtAt": "2026-11-28T05:48:25.011Z",
   "source": {
-    "drawTabDataCommit": "43bac09",
+    "drawTabDataCommit": "41e4e81",
     "schemaVersion": 1
   },
   "ratingScale": [
@@ -41,9 +41,9 @@
       ],
       "notes": [
         {
-          "date": "2026-11-13",
+          "date": "2026-11-20",
           "kind": "WARNING",
-          "text": "Not released yet (pre-order only). Its rating is based on the specs Wacom has published, not hands-on testing."
+          "text": "Launched in China; U.S. availability unverified. Its rating is based on the specs Wacom has published, not hands-on testing."
         }
       ],
       "lists": [],
@@ -136,9 +136,9 @@
       ],
       "notes": [
         {
-          "date": "2026-11-13",
+          "date": "2026-11-20",
           "kind": "WARNING",
-          "text": "Not released yet (pre-order only). Its rating is based on the specs Wacom has published, not hands-on testing."
+          "text": "Launched in China; U.S. availability unverified. Its rating is based on the specs Wacom has published, not hands-on testing."
         }
       ],
       "lists": [],
@@ -2025,10 +2025,10 @@
         "modelId": "PW600",
         "eraser": "YES",
         "buttons": 3,
-        "iaf": 4.9,
+        "iaf": 5.6,
         "iafTier": "C",
         "rating": "EXCELLENT",
-        "iafSamples": 5
+        "iafSamples": 4
       }
     },
     {
@@ -2166,10 +2166,10 @@
         "modelId": "PW600",
         "eraser": "YES",
         "buttons": 3,
-        "iaf": 4.9,
+        "iaf": 5.6,
         "iafTier": "C",
         "rating": "EXCELLENT",
-        "iafSamples": 5
+        "iafSamples": 4
       }
     },
     {
@@ -3441,10 +3441,10 @@
         "modelId": "PW600",
         "eraser": "YES",
         "buttons": 3,
-        "iaf": 4.9,
+        "iaf": 5.6,
         "iafTier": "C",
         "rating": "EXCELLENT",
-        "iafSamples": 5
+        "iafSamples": 4
       }
     },
     {
@@ -3588,10 +3588,10 @@
         "modelId": "PW600",
         "eraser": "YES",
         "buttons": 3,
-        "iaf": 4.9,
+        "iaf": 5.6,
         "iafTier": "C",
         "rating": "EXCELLENT",
-        "iafSamples": 5
+        "iafSamples": 4
       }
     },
     {
@@ -3762,10 +3762,10 @@
         "modelId": "PW600L",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 4.5,
-        "iafTier": "C",
+        "iaf": 3.9,
+        "iafTier": "B",
         "rating": "EXCELLENT",
-        "iafSamples": 3
+        "iafSamples": 2
       }
     },
     {
@@ -3849,7 +3849,23 @@
           }
         ]
       },
-      "inBox": null,
+      "inBox": [
+        "Artist Ultra 16 Drawing Display x 1",
+        "X3 Pro Smart Chip Stylus x 1",
+        "X3 Pro Slim Stylus x 1",
+        "Pen case with nibs (X3 Pro Slim Stylus nibs x 4, X3 Pro Stylus felt nibs x 4)",
+        "ACK05 Shortcut Remote x 1",
+        "Bluetooth Receiver x 1",
+        "USB-C to USB-C Cables x 2",
+        "USB-C to USB-A Cable x 1",
+        "Power Adapter x 1",
+        "3-in-1 Cable x 1",
+        "X3 Pro Slim Stylus nibs x 10",
+        "X3 Pro Stylus Standard Nibs x 10",
+        "ACS 16 Stand x 1",
+        "Cleaning Cloth x 1",
+        "Glove x 1"
+      ],
       "videos": [
         {
           "title": "Review Xencelabs 16 Lite VS Artist 16 Ultra ¿La Mejor Tableta Gráfica OLED?",
@@ -3956,7 +3972,7 @@
         "modelId": "PD21",
         "eraser": null,
         "buttons": null,
-        "iaf": 4.4,
+        "iaf": 4,
         "iafTier": "C",
         "rating": "VERY GOOD",
         "iafSamples": 6
@@ -4150,10 +4166,10 @@
         "modelId": "PW600L",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 4.5,
-        "iafTier": "C",
+        "iaf": 3.9,
+        "iafTier": "B",
         "rating": "EXCELLENT",
-        "iafSamples": 3
+        "iafSamples": 2
       }
     },
     {
@@ -4334,10 +4350,10 @@
         "modelId": "PW600L",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 4.5,
-        "iafTier": "C",
+        "iaf": 3.9,
+        "iafTier": "B",
         "rating": "EXCELLENT",
-        "iafSamples": 3
+        "iafSamples": 2
       }
     },
     {
@@ -4718,7 +4734,7 @@
         "modelId": "PD21",
         "eraser": null,
         "buttons": null,
-        "iaf": 4.4,
+        "iaf": 4,
         "iafTier": "C",
         "rating": "VERY GOOD",
         "iafSamples": 6
@@ -4933,7 +4949,7 @@
         "modelId": "PD21",
         "eraser": null,
         "buttons": null,
-        "iaf": 4.4,
+        "iaf": 4,
         "iafTier": "C",
         "rating": "VERY GOOD",
         "iafSamples": 6
@@ -5106,7 +5122,7 @@
         "dciP3": null,
         "laminated": true,
         "antiGlare": "ETCHEDGLASS",
-        "refresh": null,
+        "refresh": 60,
         "os": null,
         "ram": null,
         "storage": null,
@@ -5118,7 +5134,7 @@
         "modelId": "PD21",
         "eraser": null,
         "buttons": null,
-        "iaf": 4.4,
+        "iaf": 4,
         "iafTier": "C",
         "rating": "VERY GOOD",
         "iafSamples": 6
@@ -5275,7 +5291,7 @@
         "modelId": "3BUTTONV2",
         "eraser": null,
         "buttons": null,
-        "iaf": 3.7,
+        "iaf": 2.9,
         "iafTier": "B",
         "rating": "OK",
         "iafSamples": 3
@@ -5385,7 +5401,9 @@
         "buttons": null,
         "dials": null,
         "bluetooth": null,
-        "ports": [],
+        "ports": [
+          "USB_C"
+        ],
         "resolution": null,
         "pixelsW": null,
         "panel": null,
@@ -5407,7 +5425,7 @@
         "modelId": "PD21",
         "eraser": null,
         "buttons": null,
-        "iaf": 4.4,
+        "iaf": 4,
         "iafTier": "C",
         "rating": "VERY GOOD",
         "iafSamples": 6
@@ -5517,7 +5535,9 @@
         "buttons": null,
         "dials": null,
         "bluetooth": null,
-        "ports": [],
+        "ports": [
+          "USB_C"
+        ],
         "resolution": null,
         "pixelsW": null,
         "panel": null,
@@ -5539,7 +5559,7 @@
         "modelId": "PD21",
         "eraser": null,
         "buttons": null,
-        "iaf": 4.4,
+        "iaf": 4,
         "iafTier": "C",
         "rating": "VERY GOOD",
         "iafSamples": 6
@@ -5711,7 +5731,7 @@
         "modelId": "PD21",
         "eraser": null,
         "buttons": null,
-        "iaf": 4.4,
+        "iaf": 4,
         "iafTier": "C",
         "rating": "VERY GOOD",
         "iafSamples": 6
@@ -5877,7 +5897,7 @@
         "modelId": "PW517",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 7.3,
+        "iaf": 6.7,
         "iafTier": "D",
         "rating": "OK",
         "iafSamples": 7
@@ -6164,7 +6184,7 @@
         "dciP3": null,
         "laminated": true,
         "antiGlare": "ETCHEDGLASS",
-        "refresh": null,
+        "refresh": 60,
         "os": null,
         "ram": null,
         "storage": null,
@@ -6383,10 +6403,10 @@
         "modelId": "PD52",
         "eraser": null,
         "buttons": null,
-        "iaf": null,
-        "iafTier": null,
+        "iaf": 5.8,
+        "iafTier": "C",
         "rating": "OK",
-        "iafSamples": 0
+        "iafSamples": 4
       }
     },
     {
@@ -6569,7 +6589,7 @@
         "modelId": "PW550S",
         "eraser": "YES",
         "buttons": 2,
-        "iaf": 8.2,
+        "iaf": 8.7,
         "iafTier": "D",
         "rating": "GOOD",
         "iafSamples": 1
@@ -6693,7 +6713,9 @@
         "buttons": null,
         "dials": null,
         "bluetooth": null,
-        "ports": [],
+        "ports": [
+          "USB_C"
+        ],
         "resolution": null,
         "pixelsW": null,
         "panel": null,
@@ -6715,7 +6737,7 @@
         "modelId": "PW550S",
         "eraser": "YES",
         "buttons": 2,
-        "iaf": 8.2,
+        "iaf": 8.7,
         "iafTier": "D",
         "rating": "GOOD",
         "iafSamples": 1
@@ -6905,7 +6927,7 @@
         "modelId": "3BUTTONV2",
         "eraser": null,
         "buttons": null,
-        "iaf": 3.7,
+        "iaf": 2.9,
         "iafTier": "B",
         "rating": "OK",
         "iafSamples": 3
@@ -7079,7 +7101,7 @@
         "modelId": "PD21",
         "eraser": null,
         "buttons": null,
-        "iaf": 4.4,
+        "iaf": 4,
         "iafTier": "C",
         "rating": "VERY GOOD",
         "iafSamples": 6
@@ -7197,7 +7219,9 @@
         "buttons": null,
         "dials": null,
         "bluetooth": null,
-        "ports": [],
+        "ports": [
+          "USB_C"
+        ],
         "resolution": null,
         "pixelsW": null,
         "panel": null,
@@ -7219,7 +7243,7 @@
         "modelId": "PW110",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 9,
+        "iaf": 7.8,
         "iafTier": "D",
         "rating": "OK",
         "iafSamples": 2
@@ -7391,7 +7415,7 @@
         "dciP3": null,
         "laminated": true,
         "antiGlare": "AGFILM",
-        "refresh": null,
+        "refresh": 60,
         "os": null,
         "ram": null,
         "storage": null,
@@ -7504,7 +7528,9 @@
         "buttons": null,
         "dials": null,
         "bluetooth": null,
-        "ports": [],
+        "ports": [
+          "USB_C"
+        ],
         "resolution": null,
         "pixelsW": null,
         "panel": null,
@@ -7655,7 +7681,7 @@
         "dciP3": null,
         "laminated": true,
         "antiGlare": "ETCHEDGLASS",
-        "refresh": null,
+        "refresh": 60,
         "os": null,
         "ram": null,
         "storage": null,
@@ -7667,7 +7693,7 @@
         "modelId": "PW517",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 7.3,
+        "iaf": 6.7,
         "iafTier": "D",
         "rating": "OK",
         "iafSamples": 7
@@ -7860,7 +7886,7 @@
         "modelId": "PW517",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 7.3,
+        "iaf": 6.7,
         "iafTier": "D",
         "rating": "OK",
         "iafSamples": 7
@@ -8024,7 +8050,7 @@
         "dciP3": null,
         "laminated": true,
         "antiGlare": null,
-        "refresh": null,
+        "refresh": 60,
         "os": null,
         "ram": null,
         "storage": null,
@@ -8471,7 +8497,9 @@
         "buttons": null,
         "dials": null,
         "bluetooth": null,
-        "ports": [],
+        "ports": [
+          "USB_C"
+        ],
         "resolution": null,
         "pixelsW": null,
         "panel": null,
@@ -9231,7 +9259,7 @@
         "dciP3": null,
         "laminated": true,
         "antiGlare": "ETCHEDGLASS",
-        "refresh": null,
+        "refresh": 60,
         "os": null,
         "ram": null,
         "storage": null,
@@ -9387,7 +9415,7 @@
         "modelId": "PD51",
         "eraser": null,
         "buttons": null,
-        "iaf": 3,
+        "iaf": 2.8,
         "iafTier": "B",
         "rating": "VERY GOOD",
         "iafSamples": 4
@@ -9533,7 +9561,7 @@
         "modelId": "PD04B",
         "eraser": null,
         "buttons": null,
-        "iaf": 1.7,
+        "iaf": 1.5,
         "iafTier": "A",
         "rating": "OK",
         "iafSamples": 1
@@ -9658,7 +9686,9 @@
         "buttons": 8,
         "dials": null,
         "bluetooth": null,
-        "ports": [],
+        "ports": [
+          "USB_C"
+        ],
         "resolution": null,
         "pixelsW": null,
         "panel": null,
@@ -9680,7 +9710,7 @@
         "modelId": "P05",
         "eraser": null,
         "buttons": null,
-        "iaf": 6.8,
+        "iaf": 6.7,
         "iafTier": "D",
         "rating": "OK",
         "iafSamples": 4
@@ -9878,7 +9908,7 @@
         "modelId": "PW110",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 9,
+        "iaf": 7.8,
         "iafTier": "D",
         "rating": "OK",
         "iafSamples": 2
@@ -10074,7 +10104,7 @@
         "modelId": "PW517",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 7.3,
+        "iaf": 6.7,
         "iafTier": "D",
         "rating": "OK",
         "iafSamples": 7
@@ -10312,7 +10342,7 @@
         "dciP3": null,
         "laminated": false,
         "antiGlare": "AGFILM",
-        "refresh": null,
+        "refresh": 60,
         "os": null,
         "ram": null,
         "storage": null,
@@ -10324,7 +10354,7 @@
         "modelId": "PW517",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 7.3,
+        "iaf": 6.7,
         "iafTier": "D",
         "rating": "OK",
         "iafSamples": 7
@@ -10488,7 +10518,7 @@
         "dciP3": null,
         "laminated": true,
         "antiGlare": "ETCHEDGLASS",
-        "refresh": null,
+        "refresh": 60,
         "os": null,
         "ram": null,
         "storage": null,
@@ -10500,7 +10530,7 @@
         "modelId": "PW517",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 7.3,
+        "iaf": 6.7,
         "iafTier": "D",
         "rating": "OK",
         "iafSamples": 7
@@ -10676,7 +10706,7 @@
         "dciP3": null,
         "laminated": true,
         "antiGlare": "AGFILM",
-        "refresh": null,
+        "refresh": 60,
         "os": null,
         "ram": null,
         "storage": null,
@@ -10688,7 +10718,7 @@
         "modelId": "PW517",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 7.3,
+        "iaf": 6.7,
         "iafTier": "D",
         "rating": "OK",
         "iafSamples": 7
@@ -10855,7 +10885,7 @@
         "dciP3": null,
         "laminated": null,
         "antiGlare": "AGFILM",
-        "refresh": null,
+        "refresh": 60,
         "os": null,
         "ram": null,
         "storage": null,
@@ -11025,7 +11055,7 @@
         "dciP3": null,
         "laminated": true,
         "antiGlare": "AGFILM",
-        "refresh": null,
+        "refresh": 60,
         "os": null,
         "ram": null,
         "storage": null,
@@ -11037,7 +11067,7 @@
         "modelId": "PW517",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 7.3,
+        "iaf": 6.7,
         "iafTier": "D",
         "rating": "OK",
         "iafSamples": 7
@@ -11379,7 +11409,7 @@
         "dciP3": null,
         "laminated": null,
         "antiGlare": "AGFILM",
-        "refresh": null,
+        "refresh": 60,
         "os": null,
         "ram": null,
         "storage": null,
@@ -11555,8 +11585,8 @@
         "modelId": "PW500",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 10.7,
-        "iafTier": "F",
+        "iaf": 8.9,
+        "iafTier": "D",
         "rating": "OK",
         "iafSamples": 1
       }
@@ -12467,7 +12497,7 @@
         "dciP3": null,
         "laminated": true,
         "antiGlare": null,
-        "refresh": null,
+        "refresh": 60,
         "os": null,
         "ram": null,
         "storage": null,
@@ -12655,7 +12685,7 @@
         "dciP3": null,
         "laminated": true,
         "antiGlare": "ETCHEDGLASS",
-        "refresh": null,
+        "refresh": 60,
         "os": null,
         "ram": null,
         "storage": null,
@@ -12667,7 +12697,7 @@
         "modelId": "PW517",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 7.3,
+        "iaf": 6.7,
         "iafTier": "D",
         "rating": "OK",
         "iafSamples": 7
@@ -13046,7 +13076,7 @@
         "modelId": "PD04B",
         "eraser": null,
         "buttons": null,
-        "iaf": 1.7,
+        "iaf": 1.5,
         "iafTier": "A",
         "rating": "OK",
         "iafSamples": 1
@@ -13301,7 +13331,7 @@
       "pen": null,
       "penFacts": {
         "tilt": true,
-        "iaf": 9,
+        "iaf": 7.8,
         "iafTier": "D",
         "max": 324.5,
         "maxTier": "B",
@@ -13392,7 +13422,7 @@
         "maxTier": null,
         "buttons": 2,
         "eraser": false,
-        "includedWith": 3,
+        "includedWith": 4,
         "compatibleWith": 0
       }
     },
@@ -13471,13 +13501,13 @@
       "pen": null,
       "penFacts": {
         "tilt": true,
-        "iaf": 10.7,
-        "iafTier": "F",
+        "iaf": 8.9,
+        "iafTier": "D",
         "max": 244.3,
         "maxTier": "C",
         "buttons": 2,
         "eraser": false,
-        "includedWith": 7,
+        "includedWith": 9,
         "compatibleWith": 0
       }
     },
@@ -13556,13 +13586,13 @@
       "pen": null,
       "penFacts": {
         "tilt": true,
-        "iaf": 7.3,
+        "iaf": 6.7,
         "iafTier": "D",
         "max": 217.5,
         "maxTier": "C",
         "buttons": 2,
         "eraser": false,
-        "includedWith": 17,
+        "includedWith": 18,
         "compatibleWith": 1
       }
     },
@@ -13575,8 +13605,8 @@
       "modelId": "PW550",
       "type": "PEN",
       "status": null,
-      "year": 2024,
-      "released": "2024",
+      "year": 2023,
+      "released": "2023",
       "audience": null,
       "family": "Huion PW550 pen series",
       "familyId": null,
@@ -13641,13 +13671,13 @@
       "pen": null,
       "penFacts": {
         "tilt": true,
-        "iaf": 8.3,
+        "iaf": 8.5,
         "iafTier": "D",
         "max": 567.5,
         "maxTier": "S",
         "buttons": 2,
         "eraser": false,
-        "includedWith": 0,
+        "includedWith": 1,
         "compatibleWith": 18
       }
     },
@@ -13660,8 +13690,8 @@
       "modelId": "PW550S",
       "type": "PEN",
       "status": null,
-      "year": 2024,
-      "released": "2024",
+      "year": 2023,
+      "released": "2023",
       "audience": null,
       "family": "Huion PW550 pen series",
       "familyId": null,
@@ -13726,13 +13756,13 @@
       "pen": null,
       "penFacts": {
         "tilt": true,
-        "iaf": 8.2,
+        "iaf": 8.7,
         "iafTier": "D",
         "max": 751.4,
         "maxTier": "S",
         "buttons": 2,
         "eraser": true,
-        "includedWith": 2,
+        "includedWith": 4,
         "compatibleWith": 18
       }
     },
@@ -13811,7 +13841,7 @@
       "pen": null,
       "penFacts": {
         "tilt": true,
-        "iaf": 4.9,
+        "iaf": 5.6,
         "iafTier": "C",
         "max": 484.9,
         "maxTier": "A",
@@ -14066,8 +14096,8 @@
       "pen": null,
       "penFacts": {
         "tilt": true,
-        "iaf": 4.5,
-        "iafTier": "C",
+        "iaf": 3.9,
+        "iafTier": "B",
         "max": 538.5,
         "maxTier": "S",
         "buttons": 2,
@@ -14151,7 +14181,7 @@
       "pen": null,
       "penFacts": {
         "tilt": true,
-        "iaf": 5.5,
+        "iaf": 4,
         "iafTier": "C",
         "max": 502,
         "maxTier": "S",
@@ -14837,7 +14867,7 @@
       "pen": null,
       "penFacts": {
         "tilt": null,
-        "iaf": 3.7,
+        "iaf": 2.9,
         "iafTier": "B",
         "max": 353.9,
         "maxTier": "B",
@@ -14922,13 +14952,13 @@
       "pen": null,
       "penFacts": {
         "tilt": null,
-        "iaf": 6.8,
+        "iaf": 6.7,
         "iafTier": "D",
         "max": 259.3,
         "maxTier": "C",
         "buttons": null,
         "eraser": null,
-        "includedWith": 5,
+        "includedWith": 6,
         "compatibleWith": 0
       }
     },
@@ -15007,10 +15037,10 @@
       "pen": null,
       "penFacts": {
         "tilt": null,
-        "iaf": 1.7,
+        "iaf": 1.5,
         "iafTier": "A",
-        "max": 354.7,
-        "maxTier": "B",
+        "max": 420,
+        "maxTier": "A",
         "buttons": null,
         "eraser": null,
         "includedWith": 2,
@@ -15092,13 +15122,13 @@
       "pen": null,
       "penFacts": {
         "tilt": null,
-        "iaf": 4.4,
+        "iaf": 4,
         "iafTier": "C",
-        "max": 376.1,
-        "maxTier": "B",
+        "max": 470,
+        "maxTier": "A",
         "buttons": null,
         "eraser": null,
-        "includedWith": 13,
+        "includedWith": 14,
         "compatibleWith": 1
       }
     },
@@ -15179,7 +15209,7 @@
         "tilt": null,
         "iaf": 2.5,
         "iafTier": "B",
-        "max": 247.2,
+        "max": 290,
         "maxTier": "C",
         "buttons": null,
         "eraser": null,
@@ -15262,9 +15292,9 @@
       "pen": null,
       "penFacts": {
         "tilt": null,
-        "iaf": 3,
+        "iaf": 2.8,
         "iafTier": "B",
-        "max": 300.3,
+        "max": 367,
         "maxTier": "B",
         "buttons": null,
         "eraser": null,
@@ -15347,10 +15377,10 @@
       "pen": null,
       "penFacts": {
         "tilt": null,
-        "iaf": null,
-        "iafTier": null,
-        "max": null,
-        "maxTier": null,
+        "iaf": 5.8,
+        "iafTier": "C",
+        "max": 395,
+        "maxTier": "B",
         "buttons": null,
         "eraser": null,
         "includedWith": 3,
@@ -15464,7 +15494,7 @@
       "weight": 15.5,
       "length": 158.2,
       "diameter": 11.5,
-      "iaf": 9,
+      "iaf": 7.8,
       "iafSamples": 2,
       "rating": "OK",
       "ratingRank": 3,
@@ -15484,22 +15514,22 @@
         "units": [
           {
             "unit": "HUP.0011",
-            "value": 8.5,
-            "samples": 2,
+            "value": 7.5,
+            "samples": 1,
             "source": "measured"
           },
           {
             "unit": "HUP.0015",
-            "value": 9.4,
-            "samples": 2,
+            "value": 8.1,
+            "samples": 1,
             "source": "measured"
           }
         ],
-        "min": 8.5,
-        "max": 9.4,
-        "median": 9,
+        "min": 7.5,
+        "max": 8.1,
+        "median": 7.8,
         "tier": "D",
-        "samples": 4
+        "samples": 2
       },
       "pressureMax": {
         "units": [
@@ -15626,6 +15656,16 @@
           "status": null,
           "rating": null,
           "recommended": false
+        },
+        {
+          "id": "huion.tablet.rte100",
+          "name": "Inspiroy RTE-100",
+          "modelId": "RTE-100",
+          "year": null,
+          "type": "PENTABLET",
+          "status": null,
+          "rating": null,
+          "recommended": false
         }
       ],
       "worksWith": []
@@ -15650,7 +15690,7 @@
       "weight": 14,
       "length": 163.7,
       "diameter": 14.3,
-      "iaf": 10.7,
+      "iaf": 8.9,
       "iafSamples": 1,
       "rating": "OK",
       "ratingRank": 3,
@@ -15670,16 +15710,16 @@
         "units": [
           {
             "unit": "HUP.0013",
-            "value": 10.7,
-            "samples": 2,
+            "value": 8.9,
+            "samples": 1,
             "source": "measured"
           }
         ],
-        "min": 10.7,
-        "max": 10.7,
-        "median": 10.7,
-        "tier": "F",
-        "samples": 2
+        "min": 8.9,
+        "max": 8.9,
+        "median": 8.9,
+        "tier": "D",
+        "samples": 1
       },
       "pressureMax": {
         "units": [
@@ -15698,6 +15738,16 @@
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw500",
       "includedWith": [
+        {
+          "id": "huion.tablet.ks2201",
+          "name": "Kamvas Studio 22",
+          "modelId": "KS2201",
+          "year": 2020,
+          "type": "STANDALONE",
+          "status": null,
+          "rating": null,
+          "recommended": false
+        },
         {
           "id": "huion.tablet.hs611",
           "name": "HS611",
@@ -15767,6 +15817,16 @@
           "status": "DISCONTINUED",
           "rating": null,
           "recommended": false
+        },
+        {
+          "id": "huion.tablet.gt192",
+          "name": "Kamvas Pro 20",
+          "modelId": "GT-192",
+          "year": 2018,
+          "type": "PENDISPLAY",
+          "status": null,
+          "rating": null,
+          "recommended": false
         }
       ],
       "worksWith": []
@@ -15791,7 +15851,7 @@
       "weight": 14,
       "length": 163.7,
       "diameter": 14.3,
-      "iaf": 7.3,
+      "iaf": 6.7,
       "iafSamples": 7,
       "rating": "OK",
       "ratingRank": 3,
@@ -15811,52 +15871,52 @@
         "units": [
           {
             "unit": "HUP.0005",
-            "value": 6.1,
-            "samples": 3,
-            "source": "measured"
-          },
-          {
-            "unit": "HUP.0003",
-            "value": 6.6,
-            "samples": 3,
+            "value": 5.4,
+            "samples": 2,
             "source": "measured"
           },
           {
             "unit": "HUP.0025",
-            "value": 6.7,
+            "value": 5.7,
+            "samples": 1,
+            "source": "measured"
+          },
+          {
+            "unit": "HUP.0003",
+            "value": 6.3,
             "samples": 2,
             "source": "measured"
           },
           {
             "unit": "HUP.0001",
-            "value": 7.3,
-            "samples": 3,
+            "value": 6.7,
+            "samples": 2,
             "source": "measured"
           },
           {
             "unit": "HUP.0019",
-            "value": 7.9,
-            "samples": 3,
+            "value": 7.3,
+            "samples": 2,
             "source": "measured"
           },
           {
             "unit": "HUP.0002",
-            "value": 8.5,
-            "samples": 3,
+            "value": 7.7,
+            "samples": 2,
             "source": "measured"
           },
           {
             "unit": "HUP.0004",
-            "value": 9.2,
-            "samples": 3,
+            "value": 8.2,
+            "samples": 2,
             "source": "measured"
           }
         ],
-        "min": 6.1,
-        "max": 9.2,
-        "median": 7.3,
+        "min": 5.4,
+        "max": 8.2,
+        "median": 6.7,
         "tier": "D",
-        "samples": 20
+        "samples": 13
       },
       "pressureMax": {
         "units": [
@@ -15957,6 +16017,16 @@
           "modelId": "RDS220",
           "year": 2022,
           "type": "PENDISPLAY",
+          "status": null,
+          "rating": null,
+          "recommended": false
+        },
+        {
+          "id": "huion.tablet.kd200",
+          "name": "Inspiroy Keydial",
+          "modelId": "KD200",
+          "year": 2021,
+          "type": "PENTABLET",
           "status": null,
           "rating": null,
           "recommended": false
@@ -16102,7 +16172,7 @@
       "name": "PW550",
       "modelId": "PW550",
       "family": "Huion PW550 pen series",
-      "year": 2024,
+      "year": 2023,
       "tech": "PASSIVE_EMR",
       "pressure": 8192,
       "tilt": true,
@@ -16115,7 +16185,7 @@
       "weight": 15.5,
       "length": 157.5,
       "diameter": 12,
-      "iaf": 8.3,
+      "iaf": 8.5,
       "iafSamples": 4,
       "rating": "GOOD",
       "ratingRank": 2,
@@ -16130,7 +16200,7 @@
         }
       ],
       "notes": [],
-      "released": "2024",
+      "released": "2023",
       "pressureIaf": {
         "units": [
           {
@@ -16141,28 +16211,28 @@
           },
           {
             "unit": "HUP.0009",
-            "value": 8.3,
-            "samples": 3,
+            "value": 8.1,
+            "samples": 2,
             "source": "measured"
           },
           {
             "unit": "HUP.0006",
-            "value": 8.3,
-            "samples": 3,
+            "value": 8.8,
+            "samples": 2,
             "source": "measured"
           },
           {
             "unit": "HUP.0008",
-            "value": 9.4,
-            "samples": 2,
+            "value": 9.2,
+            "samples": 1,
             "source": "measured"
           }
         ],
         "min": 8,
-        "max": 9.4,
-        "median": 8.3,
+        "max": 9.2,
+        "median": 8.5,
         "tier": "D",
-        "samples": 9
+        "samples": 6
       },
       "pressureMax": {
         "units": [
@@ -16198,7 +16268,18 @@
         "samples": 7
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw550",
-      "includedWith": [],
+      "includedWith": [
+        {
+          "id": "huion.tablet.ks2401",
+          "name": "Kamvas Studio 24",
+          "modelId": "KS2401",
+          "year": 2023,
+          "type": "STANDALONE",
+          "status": "ACTIVE",
+          "rating": null,
+          "recommended": false
+        }
+      ],
       "worksWith": [
         {
           "id": "huion.tablet.h1061p",
@@ -16389,7 +16470,7 @@
       "name": "PW550S",
       "modelId": "PW550S",
       "family": "Huion PW550 pen series",
-      "year": 2024,
+      "year": 2023,
       "tech": "PASSIVE_EMR",
       "pressure": 8192,
       "tilt": true,
@@ -16402,7 +16483,7 @@
       "weight": 13,
       "length": 157.5,
       "diameter": 9.5,
-      "iaf": 8.2,
+      "iaf": 8.7,
       "iafSamples": 1,
       "rating": "GOOD",
       "ratingRank": 2,
@@ -16417,21 +16498,21 @@
         }
       ],
       "notes": [],
-      "released": "2024",
+      "released": "2023",
       "pressureIaf": {
         "units": [
           {
             "unit": "HUP.0007",
-            "value": 8.2,
-            "samples": 2,
+            "value": 8.7,
+            "samples": 1,
             "source": "measured"
           }
         ],
-        "min": 8.2,
-        "max": 8.2,
-        "median": 8.2,
+        "min": 8.7,
+        "max": 8.7,
+        "median": 8.7,
         "tier": "D",
-        "samples": 2
+        "samples": 1
       },
       "pressureMax": {
         "units": [
@@ -16469,6 +16550,26 @@
           "status": null,
           "rating": "GOOD",
           "recommended": true
+        },
+        {
+          "id": "huion.tablet.ks1601",
+          "name": "Kamvas Studio 16",
+          "modelId": "KS1601",
+          "year": 2023,
+          "type": "STANDALONE",
+          "status": "ACTIVE",
+          "rating": null,
+          "recommended": false
+        },
+        {
+          "id": "huion.tablet.ks2401",
+          "name": "Kamvas Studio 24",
+          "modelId": "KS2401",
+          "year": 2023,
+          "type": "STANDALONE",
+          "status": "ACTIVE",
+          "rating": null,
+          "recommended": false
         }
       ],
       "worksWith": [
@@ -16674,8 +16775,8 @@
       "weight": 15.5,
       "length": 157.5,
       "diameter": 11.8,
-      "iaf": 4.9,
-      "iafSamples": 5,
+      "iaf": 5.6,
+      "iafSamples": 4,
       "rating": "EXCELLENT",
       "ratingRank": 0,
       "ratedSince": "2026-11-13",
@@ -16694,26 +16795,20 @@
         "units": [
           {
             "unit": "HUP.0017",
-            "value": 3.8,
-            "samples": 2,
-            "source": "measured"
-          },
-          {
-            "unit": "HUP.0028",
-            "value": 4,
+            "value": 3.9,
             "samples": 1,
             "source": "measured"
           },
           {
             "unit": "HUP.0016",
-            "value": 4.9,
-            "samples": 3,
+            "value": 5.5,
+            "samples": 2,
             "source": "measured"
           },
           {
             "unit": "HUP.0014",
-            "value": 5.5,
-            "samples": 3,
+            "value": 5.6,
+            "samples": 2,
             "source": "measured"
           },
           {
@@ -16723,11 +16818,11 @@
             "source": "measured"
           }
         ],
-        "min": 3.8,
+        "min": 3.9,
         "max": 5.6,
-        "median": 4.9,
+        "median": 5.6,
         "tier": "C",
-        "samples": 10
+        "samples": 6
       },
       "pressureMax": {
         "units": [
@@ -16964,8 +17059,8 @@
       "weight": 13,
       "length": 157.5,
       "diameter": 9.5,
-      "iaf": 4.5,
-      "iafSamples": 3,
+      "iaf": 3.9,
+      "iafSamples": 2,
       "rating": "EXCELLENT",
       "ratingRank": 0,
       "ratedSince": "2026-11-13",
@@ -16984,28 +17079,22 @@
         "units": [
           {
             "unit": "HUP.0020",
-            "value": 4,
-            "samples": 3,
-            "source": "measured"
-          },
-          {
-            "unit": "HUP.0030",
-            "value": 4.5,
-            "samples": 1,
+            "value": 2.8,
+            "samples": 2,
             "source": "measured"
           },
           {
             "unit": "HUP.0018",
-            "value": 4.8,
+            "value": 5,
             "samples": 1,
-            "source": "measured"
+            "source": "estimated"
           }
         ],
-        "min": 4,
-        "max": 4.8,
-        "median": 4.5,
-        "tier": "C",
-        "samples": 5
+        "min": 2.8,
+        "max": 5,
+        "median": 3.9,
+        "tier": "B",
+        "samples": 3
       },
       "pressureMax": {
         "units": [
@@ -17083,8 +17172,8 @@
       "weight": null,
       "length": null,
       "diameter": null,
-      "iaf": 5.5,
-      "iafSamples": 2,
+      "iaf": 4,
+      "iafSamples": 1,
       "rating": "EXCELLENT",
       "ratingRank": 0,
       "ratedSince": "2026-11-13",
@@ -17103,22 +17192,16 @@
         "units": [
           {
             "unit": "HUP.0010",
-            "value": 3.7,
-            "samples": 3,
-            "source": "measured"
-          },
-          {
-            "unit": "HUP.0029",
-            "value": 7.2,
-            "samples": 1,
+            "value": 4,
+            "samples": 2,
             "source": "measured"
           }
         ],
-        "min": 3.7,
-        "max": 7.2,
-        "median": 5.5,
+        "min": 4,
+        "max": 4,
+        "median": 4,
         "tier": "C",
-        "samples": 4
+        "samples": 2
       },
       "pressureMax": {
         "units": [
@@ -18661,7 +18744,7 @@
       "weight": null,
       "length": null,
       "diameter": null,
-      "iaf": 3.7,
+      "iaf": 2.9,
       "iafSamples": 3,
       "rating": "OK",
       "ratingRank": 3,
@@ -18681,28 +18764,28 @@
         "units": [
           {
             "unit": "XEP.0005",
-            "value": 2.8,
-            "samples": 2,
+            "value": 2.4,
+            "samples": 1,
             "source": "measured"
           },
           {
             "unit": "XEP.0002",
-            "value": 3.7,
-            "samples": 2,
+            "value": 2.9,
+            "samples": 1,
             "source": "measured"
           },
           {
             "unit": "XEP.0007",
-            "value": 4,
-            "samples": 2,
+            "value": 3,
+            "samples": 1,
             "source": "measured"
           }
         ],
-        "min": 2.8,
-        "max": 4,
-        "median": 3.7,
+        "min": 2.4,
+        "max": 3,
+        "median": 2.9,
         "tier": "B",
-        "samples": 6
+        "samples": 3
       },
       "pressureMax": {
         "units": [
@@ -18786,7 +18869,7 @@
       "weight": null,
       "length": null,
       "diameter": null,
-      "iaf": 6.8,
+      "iaf": 6.7,
       "iafSamples": 4,
       "rating": "OK",
       "ratingRank": 3,
@@ -18807,33 +18890,33 @@
           {
             "unit": "XPP.0020",
             "value": 6.1,
-            "samples": 2,
+            "samples": 1,
             "source": "measured"
           },
           {
             "unit": "XPP.0006",
-            "value": 6.5,
-            "samples": 3,
+            "value": 6.3,
+            "samples": 2,
             "source": "measured"
           },
           {
             "unit": "XPP.0004",
             "value": 7,
-            "samples": 3,
+            "samples": 2,
             "source": "measured"
           },
           {
             "unit": "XPP.0005",
-            "value": 8.5,
-            "samples": 3,
+            "value": 7.9,
+            "samples": 2,
             "source": "measured"
           }
         ],
         "min": 6.1,
-        "max": 8.5,
-        "median": 6.8,
+        "max": 7.9,
+        "median": 6.7,
         "tier": "D",
-        "samples": 11
+        "samples": 7
       },
       "pressureMax": {
         "units": [
@@ -18911,6 +18994,16 @@
           "recommended": false
         },
         {
+          "id": "xppen.tablet.artist133v2",
+          "name": "Artist 13.3 V2",
+          "modelId": "ARTIST133V2",
+          "year": null,
+          "type": "PENDISPLAY",
+          "status": null,
+          "rating": null,
+          "recommended": false
+        },
+        {
           "id": "xppen.tablet.g640sv2",
           "name": "Star G640S V2 Android",
           "modelId": "G640SV2",
@@ -18943,7 +19036,7 @@
       "weight": null,
       "length": null,
       "diameter": null,
-      "iaf": 1.7,
+      "iaf": 1.5,
       "iafSamples": 1,
       "rating": "OK",
       "ratingRank": 3,
@@ -18963,14 +19056,14 @@
         "units": [
           {
             "unit": "XPP.0016",
-            "value": 1.7,
+            "value": 1.5,
             "samples": 3,
             "source": "measured"
           }
         ],
-        "min": 1.7,
-        "max": 1.7,
-        "median": 1.7,
+        "min": 1.5,
+        "max": 1.5,
+        "median": 1.5,
         "tier": "A",
         "samples": 3
       },
@@ -18978,16 +19071,16 @@
         "units": [
           {
             "unit": "XPP.0016",
-            "value": 354.7,
-            "samples": 2,
-            "source": "estimated"
+            "value": 420,
+            "samples": 1,
+            "source": "measured"
           }
         ],
-        "min": 354.7,
-        "max": 354.7,
-        "median": 354.7,
-        "tier": "B",
-        "samples": 2
+        "min": 420,
+        "max": 420,
+        "median": 420,
+        "tier": "A",
+        "samples": 1
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd04b",
       "includedWith": [
@@ -19034,7 +19127,7 @@
       "weight": null,
       "length": null,
       "diameter": null,
-      "iaf": 4.4,
+      "iaf": 4,
       "iafSamples": 6,
       "rating": "VERY GOOD",
       "ratingRank": 1,
@@ -19072,8 +19165,14 @@
           },
           {
             "unit": "XPP.0015",
-            "value": 5,
+            "value": 4.2,
             "samples": 3,
+            "source": "measured"
+          },
+          {
+            "unit": "XPP.0017",
+            "value": 4.9,
+            "samples": 2,
             "source": "measured"
           },
           {
@@ -19081,64 +19180,58 @@
             "value": 5.8,
             "samples": 3,
             "source": "measured"
-          },
-          {
-            "unit": "XPP.0017",
-            "value": 6.6,
-            "samples": 2,
-            "source": "measured"
           }
         ],
         "min": 2.5,
-        "max": 6.6,
-        "median": 4.4,
+        "max": 5.8,
+        "median": 4,
         "tier": "C",
         "samples": 17
       },
       "pressureMax": {
         "units": [
           {
-            "unit": "XPP.0002",
-            "value": 269.3,
-            "samples": 2,
-            "source": "estimated"
-          },
-          {
             "unit": "XPP.0017",
-            "value": 325.4,
+            "value": 380,
             "samples": 1,
-            "source": "estimated"
+            "source": "measured"
           },
           {
             "unit": "XPP.0015",
-            "value": 373.1,
-            "samples": 2,
-            "source": "estimated"
+            "value": 390,
+            "samples": 1,
+            "source": "measured"
+          },
+          {
+            "unit": "XPP.0002",
+            "value": 450,
+            "samples": 1,
+            "source": "measured"
           },
           {
             "unit": "XPP.0013",
-            "value": 379.1,
-            "samples": 2,
-            "source": "estimated"
+            "value": 490,
+            "samples": 1,
+            "source": "measured"
           },
           {
             "unit": "XPP.0001",
-            "value": 409.2,
-            "samples": 2,
-            "source": "estimated"
+            "value": 620,
+            "samples": 1,
+            "source": "measured"
           },
           {
             "unit": "XPP.0003",
-            "value": 452.6,
-            "samples": 2,
-            "source": "estimated"
+            "value": 760,
+            "samples": 1,
+            "source": "measured"
           }
         ],
-        "min": 269.3,
-        "max": 452.6,
-        "median": 376.1,
-        "tier": "B",
-        "samples": 11
+        "min": 380,
+        "max": 760,
+        "median": 470,
+        "tier": "A",
+        "samples": 6
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd21",
       "includedWith": [
@@ -19171,6 +19264,16 @@
           "status": "AVAILABLE",
           "rating": "VERY GOOD",
           "recommended": true
+        },
+        {
+          "id": "xppen.tablet.md130fh",
+          "name": "Artist 13.3 Pro V2",
+          "modelId": "MD130FH",
+          "year": 2024,
+          "type": "PENDISPLAY",
+          "status": null,
+          "rating": null,
+          "recommended": false
         },
         {
           "id": "xppen.tablet.md220qh",
@@ -19341,16 +19444,16 @@
         "units": [
           {
             "unit": "XPP.0007",
-            "value": 247.2,
-            "samples": 2,
-            "source": "estimated"
+            "value": 290,
+            "samples": 1,
+            "source": "measured"
           }
         ],
-        "min": 247.2,
-        "max": 247.2,
-        "median": 247.2,
+        "min": 290,
+        "max": 290,
+        "median": 290,
         "tier": "C",
-        "samples": 2
+        "samples": 1
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd22",
       "includedWith": [
@@ -19478,7 +19581,7 @@
       "weight": null,
       "length": null,
       "diameter": null,
-      "iaf": 3,
+      "iaf": 2.8,
       "iafSamples": 4,
       "rating": "VERY GOOD",
       "ratingRank": 1,
@@ -19510,55 +19613,55 @@
           },
           {
             "unit": "XPP.0012",
-            "value": 3.2,
+            "value": 2.9,
             "samples": 3,
             "source": "measured"
           },
           {
             "unit": "XPP.0019",
-            "value": 4.2,
+            "value": 2.9,
             "samples": 2,
             "source": "measured"
           }
         ],
         "min": 2.5,
-        "max": 4.2,
-        "median": 3,
+        "max": 2.9,
+        "median": 2.8,
         "tier": "B",
         "samples": 11
       },
       "pressureMax": {
         "units": [
           {
-            "unit": "XPP.0008",
-            "value": 258,
-            "samples": 2,
-            "source": "estimated"
+            "unit": "XPP.0014",
+            "value": 290,
+            "samples": 1,
+            "source": "measured"
           },
           {
-            "unit": "XPP.0014",
-            "value": 274.2,
-            "samples": 2,
-            "source": "estimated"
+            "unit": "XPP.0008",
+            "value": 319,
+            "samples": 1,
+            "source": "measured"
           },
           {
             "unit": "XPP.0019",
-            "value": 326.4,
+            "value": 415,
             "samples": 1,
-            "source": "estimated"
+            "source": "measured"
           },
           {
             "unit": "XPP.0012",
-            "value": 380.9,
-            "samples": 2,
-            "source": "estimated"
+            "value": 420,
+            "samples": 1,
+            "source": "measured"
           }
         ],
-        "min": 258,
-        "max": 380.9,
-        "median": 300.3,
+        "min": 290,
+        "max": 420,
+        "median": 367,
         "tier": "B",
-        "samples": 7
+        "samples": 4
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd51",
       "includedWith": [
@@ -19655,8 +19758,8 @@
       "weight": null,
       "length": null,
       "diameter": null,
-      "iaf": null,
-      "iafSamples": 0,
+      "iaf": 5.8,
+      "iafSamples": 4,
       "rating": "OK",
       "ratingRank": 3,
       "ratedSince": "2026-11-13",
@@ -19671,8 +19774,72 @@
       ],
       "notes": [],
       "released": "",
-      "pressureIaf": null,
-      "pressureMax": null,
+      "pressureIaf": {
+        "units": [
+          {
+            "unit": "XPP.0024",
+            "value": 3.8,
+            "samples": 2,
+            "source": "measured"
+          },
+          {
+            "unit": "XPP.0022",
+            "value": 4.8,
+            "samples": 2,
+            "source": "measured"
+          },
+          {
+            "unit": "XPP.0021",
+            "value": 6.8,
+            "samples": 2,
+            "source": "measured"
+          },
+          {
+            "unit": "XPP.0023",
+            "value": 8.5,
+            "samples": 2,
+            "source": "measured"
+          }
+        ],
+        "min": 3.8,
+        "max": 8.5,
+        "median": 5.8,
+        "tier": "C",
+        "samples": 8
+      },
+      "pressureMax": {
+        "units": [
+          {
+            "unit": "XPP.0021",
+            "value": 360,
+            "samples": 1,
+            "source": "measured"
+          },
+          {
+            "unit": "XPP.0022",
+            "value": 380,
+            "samples": 1,
+            "source": "measured"
+          },
+          {
+            "unit": "XPP.0024",
+            "value": 410,
+            "samples": 1,
+            "source": "measured"
+          },
+          {
+            "unit": "XPP.0023",
+            "value": 440,
+            "samples": 1,
+            "source": "measured"
+          }
+        ],
+        "min": 360,
+        "max": 440,
+        "median": 395,
+        "tier": "B",
+        "samples": 4
+      },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd52",
       "includedWith": [
         {
@@ -19686,9 +19853,9 @@
           "recommended": false
         },
         {
-          "id": "xppen.tablet.magicpro13",
+          "id": "xppen.tablet.mdp1311",
           "name": "Magic Pro 13",
-          "modelId": "MagicPro13",
+          "modelId": "MDP1311",
           "year": 2026,
           "type": "STANDALONE",
           "status": "ACTIVE",
@@ -20378,6 +20545,16 @@
           "recommended": true
         },
         {
+          "id": "huion.tablet.rds130",
+          "name": "Kamvas 13 (Gen 3) SE",
+          "modelId": "RDS-130",
+          "year": 2025,
+          "type": "PENDISPLAY",
+          "status": null,
+          "rating": null,
+          "recommended": false
+        },
+        {
           "id": "huion.tablet.gs1563",
           "name": "Kamvas 16 GEN3",
           "modelId": "GS1563",
@@ -20589,6 +20766,16 @@
           "year": 2026,
           "type": "PENDISPLAY",
           "status": "ACTIVE",
+          "rating": null,
+          "recommended": false
+        },
+        {
+          "id": "xppen.tablet.cd161qh",
+          "name": "Artist 16 3rd (2.5K)",
+          "modelId": "CD161QH",
+          "year": 2026,
+          "type": "PENDISPLAY",
+          "status": null,
           "rating": null,
           "recommended": false
         },
@@ -21085,8 +21272,8 @@
     }
   ],
   "familyCoverage": {
-    "tablets": 399,
-    "withoutFamily": 99
+    "tablets": 422,
+    "withoutFamily": 116
   },
   "issues": [],
   "notCovered": []
