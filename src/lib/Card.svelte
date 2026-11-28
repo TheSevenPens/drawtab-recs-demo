@@ -12,7 +12,6 @@
 	const flags = $derived(
 		[
 			item.status === 'DISCONTINUED' ? 'discontinued' : null,
-			item.ratingBasis === 'SPECS_ONLY' && item.kind !== 'pen' ? 'not released yet' : null,
 			item.kind === 'family' ? 'product family' : null,
 			...shownLists(item).map((l) => LIST_LABEL[l] ?? l.toLowerCase())
 		].filter(Boolean) as string[]
@@ -35,7 +34,7 @@
 			</dl>
 		{/if}
 		{#if flags.length}
-			<div class="flags">{#each flags as f, k (k)}<span class="flag" class:warn={f === 'discontinued' || f === 'not released yet'}>{f}</span>{/each}</div>
+			<div class="flags">{#each flags as f, k (k)}<span class="flag" class:warn={f === 'discontinued'}>{f}</span>{/each}</div>
 		{/if}
 		{#each notes as n, k (k)}
 			<p class="note {n.kind.toLowerCase()}">{n.text}</p>
