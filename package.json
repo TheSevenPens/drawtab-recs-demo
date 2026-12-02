@@ -9,7 +9,8 @@
 		"build": "vite build",
 		"preview": "vite preview --port 5178",
 		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
-		"data": "node scripts/build-data.mjs"
+		"data": "node scripts/build-data.mjs",
+		"check-catalog": "node scripts/check-catalog.mjs"
 	},
 	"devDependencies": {
 		"@sveltejs/adapter-static": "^3.0.10",

@@ -1,0 +1,80 @@
+name: Refresh data
+
+# Keeps the live site within about an hour of DrawTabData, like the Explorer's
+# bump-data.yml. Twice an hour it compares the DrawTabData commit the live
+# catalog was built from (source.drawTabDataCommit in /data/catalog.json) with
+# the tip of DrawTabData master. If they differ, it starts deploy.yml for that
+# commit; deploy.yml rebuilds the catalog, sanity-checks it, and publishes.
+# Nothing is committed to this repo.
+#
+# If the deploy for a DrawTabData commit fails (for example the catalog fails
+# its sanity check), that commit is not retried every 30 minutes: the next
+# DrawTabData commit gets a fresh try. To retry the same one, run deploy.yml by
+# hand.
+
+on:
+  schedule:
+    # Off the hour and half hour, when scheduled runs are most delayed.
+    - cron: '12,42 * * * *'
+  workflow_dispatch:
+
+permissions:
+  actions: write # start deploy.yml
+  contents: read
+  pages: read
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      DTD_URL: https://github.com/TheSevenPens/DrawTabData.git
+      DTD_BRANCH: master
+    steps:
+      - name: Compare the live catalog with DrawTabData
+        run: |
+          set -euo pipefail
+          tip=$(git ls-remote "$DTD_URL" "refs/heads/$DTD_BRANCH" | cut -f1)
+          [ -n "$tip" ] || { echo "::error::Could not read the tip of $DTD_BRANCH in $DTD_URL"; exit 1; }
+
+          site=$(gh api "repos/$REPO/pages" -q .html_url)
+          # A missing or unreadable catalog counts as out of date.
+          live=$(curl -fsS "${site%/}/data/catalog.json?refresh=$(date +%s)" |
+            node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{console.log(JSON.parse(s).source?.drawTabDataCommit ?? "")}catch{console.log("")}})' || true)
+          echo "live catalog built from: ${live:-unknown}"
+          echo "tip of $DTD_BRANCH:      $tip"
+
+          # The catalog records a short hash.
+          if [ -n "$live" ] && [ "${tip#"$live"}" != "$tip" ]; then
+            echo "The data is current."
+            exit 0
+          fi
+
+          deploys() {
+            gh run list -R "$REPO" --workflow deploy.yml --limit 30 \
+              --json databaseId,displayTitle,status,conclusion,createdAt,updatedAt --jq "$1"
+          }
+
+          # A deploy still running, or one that finished in the last 20 minutes
+          # (the Pages CDN caches for up to 10), will already serve new data.
+          busy=$(deploys '[.[] | select(.status != "completed" or (now - (.updatedAt | fromdateiso8601)) < 1200)] | length')
+          if [ "$busy" -gt 0 ]; then
+            echo "A deploy is running or just finished; checking again next time."
+            exit 0
+          fi
+
+          # Already tried this exact commit and it failed: wait for a newer one.
+          tried=$(deploys "[.[] | select((.displayTitle | contains(\"$tip\")) and .conclusion == \"failure\")] | length")
+          if [ "$tried" -gt 0 ]; then
+            echo "::warning::The deploy for DrawTabData $tip failed. Waiting for a newer DrawTabData commit (run deploy.yml by hand to retry)."
+            exit 0
+          fi
+
+          echo "Starting deploy.yml for DrawTabData $tip."
+          gh workflow run deploy.yml -R "$REPO" --ref main -f drawtabdata_ref="$tip"
