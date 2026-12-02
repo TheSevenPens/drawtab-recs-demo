@@ -1,16 +1,31 @@
-# Builds the static site and publishes it to GitHub Pages on every push to main.
+# Builds the static site and publishes it to GitHub Pages.
+#
+# The catalog (static/data/catalog.json) is rebuilt here from DrawTabData on
+# every deploy, so the live site always carries the DrawTabData commit it was
+# built from, never whatever copy happened to be committed. The committed copy
+# is only for local development (npm run dev).
+#
+# Started by a push to main, by hand, or by refresh-data.yml when DrawTabData
+# has moved (it passes the commit it saw as drawtabdata_ref).
 name: Deploy to GitHub Pages
+run-name: "Deploy (DrawTabData ${{ inputs.drawtabdata_ref || 'master' }})"
 
 on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      drawtabdata_ref:
+        description: DrawTabData branch or commit to build the catalog from.
+        type: string
+        default: master
 
 permissions:
   contents: read
   pages: write
   id-token: write
 
+# Every deploy publishes the whole site, so a newer run makes an older one redundant.
 concurrency:
   group: pages
   cancel-in-progress: true
@@ -18,6 +33,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      DTD_REF: ${{ inputs.drawtabdata_ref || 'master' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -25,6 +43,23 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+
+      # Outside the workspace so svelte-check never looks at DrawTabData's own sources.
+      - name: Fetch DrawTabData
+        run: |
+          set -euo pipefail
+          dtd="$RUNNER_TEMP/DrawTabData"
+          git init -q "$dtd"
+          git -C "$dtd" fetch -q --depth 1 https://github.com/TheSevenPens/DrawTabData.git "$DTD_REF"
+          git -C "$dtd" checkout -q FETCH_HEAD
+          echo "DrawTabData at $(git -C "$dtd" rev-parse HEAD) ($DTD_REF)"
+
+      - name: Build the catalog from DrawTabData
+        run: npm run data -- --data "$RUNNER_TEMP/DrawTabData"
+
+      - name: Sanity-check the catalog
+        run: npm run check-catalog
+
       - run: npm run check
       - run: npm run build
         env:
@@ -37,6 +72,7 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

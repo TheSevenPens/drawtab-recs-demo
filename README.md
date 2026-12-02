@@ -36,12 +36,31 @@ npm run data                                  (finds ..\GitHub\DrawTabData or th
 npm run data -- --data C:\path\to\DrawTabData
 ```
 
+The committed `static/data/catalog.json` is for local development only. The
+live site never uses it: every deploy rebuilds the catalog from DrawTabData
+(see Publishing), so you don't need to commit a rebuilt catalog for the site to
+pick up a DrawTabData change.
+
+`npm run check-catalog` runs the same sanity check deploys do (record counts,
+duplicate ids, ratings present, no build-data issues).
+
 ## Publishing
 
-Every push to `main` builds the site and publishes it to GitHub Pages
-(`.github/workflows/deploy.yml`). Pages must be set to "GitHub Actions" under
-Settings > Pages. To redeploy without a change, run the workflow from the
-Actions tab.
+`.github/workflows/deploy.yml` builds the site and publishes it to GitHub
+Pages. It fetches DrawTabData `master` (or the commit it is given), rebuilds
+`static/data/catalog.json` with `npm run data`, sanity-checks it with
+`npm run check-catalog`, then runs `npm run check` and the build. A catalog
+that fails the check is not deployed.
+
+It runs on every push to `main`, by hand from the Actions tab, and from
+`.github/workflows/refresh-data.yml`, which keeps the live site current with
+DrawTabData: at :12 and :42 past every hour it compares the DrawTabData commit
+the live catalog was built from (`source.drawTabDataCommit`) with the tip of
+DrawTabData `master` and, if they differ, starts a deploy for that commit. A
+DrawTabData commit whose deploy failed is not retried on every run; the next
+DrawTabData commit gets a fresh try, or run `deploy.yml` by hand to retry.
+
+Pages must be set to "GitHub Actions" under Settings > Pages.
 
 ## Build for hosting
 
