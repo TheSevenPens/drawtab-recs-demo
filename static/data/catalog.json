@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-02T09:32:20.925Z",
+  "builtAt": "2026-12-08T04:29:46.411Z",
   "source": {
-    "drawTabDataCommit": "a6de0b5",
+    "drawTabDataCommit": "1ea54fe",
     "schemaVersion": 1
   },
   "ratingScale": [
@@ -99,7 +99,7 @@
         "id": "wacom.pen.acp502",
         "name": "Lite Pen",
         "modelId": "ACP-502",
-        "eraser": null,
+        "eraser": "NO",
         "buttons": 2,
         "iaf": null,
         "iafTier": null,
@@ -194,7 +194,7 @@
         "id": "wacom.pen.acp502",
         "name": "Lite Pen",
         "modelId": "ACP-502",
-        "eraser": null,
+        "eraser": "NO",
         "buttons": 2,
         "iaf": null,
         "iafTier": null,
@@ -2025,10 +2025,10 @@
         "modelId": "PW600",
         "eraser": "YES",
         "buttons": 3,
-        "iaf": 5.6,
+        "iaf": 5.2,
         "iafTier": "C",
         "rating": "EXCELLENT",
-        "iafSamples": 4
+        "iafSamples": 6
       }
     },
     {
@@ -2166,10 +2166,10 @@
         "modelId": "PW600",
         "eraser": "YES",
         "buttons": 3,
-        "iaf": 5.6,
+        "iaf": 5.2,
         "iafTier": "C",
         "rating": "EXCELLENT",
-        "iafSamples": 4
+        "iafSamples": 6
       }
     },
     {
@@ -3441,10 +3441,10 @@
         "modelId": "PW600",
         "eraser": "YES",
         "buttons": 3,
-        "iaf": 5.6,
+        "iaf": 5.2,
         "iafTier": "C",
         "rating": "EXCELLENT",
-        "iafSamples": 4
+        "iafSamples": 6
       }
     },
     {
@@ -3458,7 +3458,7 @@
       "status": null,
       "year": 2026,
       "released": "2026-09-09",
-      "audience": null,
+      "audience": "Professional",
       "family": null,
       "familyId": null,
       "rating": "VERY GOOD",
@@ -3588,10 +3588,10 @@
         "modelId": "PW600",
         "eraser": "YES",
         "buttons": 3,
-        "iaf": 5.6,
+        "iaf": 5.2,
         "iafTier": "C",
         "rating": "EXCELLENT",
-        "iafSamples": 4
+        "iafSamples": 6
       }
     },
     {
@@ -3762,10 +3762,10 @@
         "modelId": "PW600L",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 3.9,
-        "iafTier": "B",
+        "iaf": 4.9,
+        "iafTier": "C",
         "rating": "EXCELLENT",
-        "iafSamples": 2
+        "iafSamples": 3
       }
     },
     {
@@ -3967,15 +3967,15 @@
         "battery": null
       },
       "pen": {
-        "id": "xppen.pen.pd21",
-        "name": "X3 Pro",
-        "modelId": "PD21",
+        "id": "xppen.pen.pd21d",
+        "name": "X3 Pro Smart Chip Stylus (PD21D)",
+        "modelId": "PD21D",
         "eraser": "YES",
         "buttons": 2,
-        "iaf": 4,
-        "iafTier": "C",
-        "rating": "VERY GOOD",
-        "iafSamples": 6
+        "iaf": null,
+        "iafTier": null,
+        "rating": null,
+        "iafSamples": 0
       }
     },
     {
@@ -4166,10 +4166,10 @@
         "modelId": "PW600L",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 3.9,
-        "iafTier": "B",
+        "iaf": 4.9,
+        "iafTier": "C",
         "rating": "EXCELLENT",
-        "iafSamples": 2
+        "iafSamples": 3
       }
     },
     {
@@ -4350,10 +4350,10 @@
         "modelId": "PW600L",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 3.9,
-        "iafTier": "B",
+        "iaf": 4.9,
+        "iafTier": "C",
         "rating": "EXCELLENT",
-        "iafSamples": 2
+        "iafSamples": 3
       }
     },
     {
@@ -4546,7 +4546,7 @@
       },
       "pen": {
         "id": "xppen.pen.pd22",
-        "name": "X3 Pro Roller",
+        "name": "X3 Pro Roller Stylus (PD22)",
         "modelId": "PD22",
         "eraser": "NO",
         "buttons": 2,
@@ -4730,7 +4730,7 @@
       },
       "pen": {
         "id": "xppen.pen.pd21",
-        "name": "X3 Pro",
+        "name": "X3 Pro Smart Chip Stylus (PD21)",
         "modelId": "PD21",
         "eraser": "YES",
         "buttons": 2,
@@ -4944,15 +4944,15 @@
         "battery": null
       },
       "pen": {
-        "id": "xppen.pen.pd21",
-        "name": "X3 Pro",
-        "modelId": "PD21",
+        "id": "xppen.pen.pd21d",
+        "name": "X3 Pro Smart Chip Stylus (PD21D)",
+        "modelId": "PD21D",
         "eraser": "YES",
         "buttons": 2,
-        "iaf": 4,
-        "iafTier": "C",
-        "rating": "VERY GOOD",
-        "iafSamples": 6
+        "iaf": null,
+        "iafTier": null,
+        "rating": null,
+        "iafSamples": 0
       }
     },
     {
@@ -5129,15 +5129,15 @@
         "battery": null
       },
       "pen": {
-        "id": "xppen.pen.pd21",
-        "name": "X3 Pro",
-        "modelId": "PD21",
+        "id": "xppen.pen.pd21d",
+        "name": "X3 Pro Smart Chip Stylus (PD21D)",
+        "modelId": "PD21D",
         "eraser": "YES",
         "buttons": 2,
-        "iaf": 4,
-        "iafTier": "C",
-        "rating": "VERY GOOD",
-        "iafSamples": 6
+        "iaf": null,
+        "iafTier": null,
+        "rating": null,
+        "iafSamples": 0
       }
     },
     {
@@ -5289,8 +5289,8 @@
         "id": "xencelabs.pen.3buttonv2",
         "name": "3-Button Pen V2",
         "modelId": "3BUTTONV2",
-        "eraser": null,
-        "buttons": null,
+        "eraser": "YES",
+        "buttons": 3,
         "iaf": 2.9,
         "iafTier": "B",
         "rating": "OK",
@@ -5420,15 +5420,15 @@
         "battery": null
       },
       "pen": {
-        "id": "xppen.pen.pd21",
-        "name": "X3 Pro",
-        "modelId": "PD21",
-        "eraser": "YES",
-        "buttons": 2,
-        "iaf": 4,
-        "iafTier": "C",
-        "rating": "VERY GOOD",
-        "iafSamples": 6
+        "id": "xppen.pen.pd21c",
+        "name": "X3 Pro Smart Chip Stylus (PD21C)",
+        "modelId": "PD21C",
+        "eraser": null,
+        "buttons": null,
+        "iaf": null,
+        "iafTier": null,
+        "rating": null,
+        "iafSamples": 0
       }
     },
     {
@@ -5554,15 +5554,15 @@
         "battery": null
       },
       "pen": {
-        "id": "xppen.pen.pd21",
-        "name": "X3 Pro",
-        "modelId": "PD21",
-        "eraser": "YES",
-        "buttons": 2,
-        "iaf": 4,
-        "iafTier": "C",
-        "rating": "VERY GOOD",
-        "iafSamples": 6
+        "id": "xppen.pen.pd21c",
+        "name": "X3 Pro Smart Chip Stylus (PD21C)",
+        "modelId": "PD21C",
+        "eraser": null,
+        "buttons": null,
+        "iaf": null,
+        "iafTier": null,
+        "rating": null,
+        "iafSamples": 0
       }
     },
     {
@@ -5726,15 +5726,15 @@
         "battery": null
       },
       "pen": {
-        "id": "xppen.pen.pd21",
-        "name": "X3 Pro",
-        "modelId": "PD21",
-        "eraser": "YES",
-        "buttons": 2,
-        "iaf": 4,
-        "iafTier": "C",
-        "rating": "VERY GOOD",
-        "iafSamples": 6
+        "id": "xppen.pen.pd21c",
+        "name": "X3 Pro Smart Chip Stylus (PD21C)",
+        "modelId": "PD21C",
+        "eraser": null,
+        "buttons": null,
+        "iaf": null,
+        "iafTier": null,
+        "rating": null,
+        "iafSamples": 0
       }
     },
     {
@@ -5748,7 +5748,7 @@
       "status": null,
       "year": 2022,
       "released": "2022-08-15",
-      "audience": "Consumer",
+      "audience": "Professional",
       "family": null,
       "familyId": null,
       "rating": "VERY GOOD",
@@ -5897,7 +5897,7 @@
         "modelId": "PW517",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 6.7,
+        "iaf": 6.5,
         "iafTier": "D",
         "rating": "OK",
         "iafSamples": 7
@@ -6194,8 +6194,8 @@
         "id": "huion.pen.pw600a",
         "name": "PW600A",
         "modelId": "PW600A",
-        "eraser": null,
-        "buttons": null,
+        "eraser": "NO",
+        "buttons": 3,
         "iaf": null,
         "iafTier": null,
         "rating": "EXCELLENT",
@@ -6589,7 +6589,7 @@
         "modelId": "PW550S",
         "eraser": "YES",
         "buttons": 2,
-        "iaf": 8.7,
+        "iaf": 7.9,
         "iafTier": "D",
         "rating": "GOOD",
         "iafSamples": 1
@@ -6737,7 +6737,7 @@
         "modelId": "PW550S",
         "eraser": "YES",
         "buttons": 2,
-        "iaf": 8.7,
+        "iaf": 7.9,
         "iafTier": "D",
         "rating": "GOOD",
         "iafSamples": 1
@@ -6925,8 +6925,8 @@
         "id": "xencelabs.pen.3buttonv2",
         "name": "3-Button Pen V2",
         "modelId": "3BUTTONV2",
-        "eraser": null,
-        "buttons": null,
+        "eraser": "YES",
+        "buttons": 3,
         "iaf": 2.9,
         "iafTier": "B",
         "rating": "OK",
@@ -7097,7 +7097,7 @@
       },
       "pen": {
         "id": "xppen.pen.pd21",
-        "name": "X3 Pro",
+        "name": "X3 Pro Smart Chip Stylus (PD21)",
         "modelId": "PD21",
         "eraser": "YES",
         "buttons": 2,
@@ -7693,7 +7693,7 @@
         "modelId": "PW517",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 6.7,
+        "iaf": 6.5,
         "iafTier": "D",
         "rating": "OK",
         "iafSamples": 7
@@ -7886,7 +7886,7 @@
         "modelId": "PW517",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 6.7,
+        "iaf": 6.5,
         "iafTier": "D",
         "rating": "OK",
         "iafSamples": 7
@@ -9411,7 +9411,7 @@
       },
       "pen": {
         "id": "xppen.pen.pd51",
-        "name": "X3 Pro Slim",
+        "name": "X3 Pro Slim Stylus (PD51)",
         "modelId": "PD51",
         "eraser": "NO",
         "buttons": 2,
@@ -9556,15 +9556,15 @@
         "battery": 8000
       },
       "pen": {
-        "id": "xppen.pen.pd04b",
-        "name": "X3 Note Pad Pen",
-        "modelId": "PD04B",
-        "eraser": "NO",
-        "buttons": 1,
-        "iaf": 1.5,
-        "iafTier": "A",
-        "rating": "OK",
-        "iafSamples": 1
+        "id": "xppen.pen.pd04a",
+        "name": "X3 Pro Pencil (original Magic Drawing Pad)",
+        "modelId": "PD04A",
+        "eraser": null,
+        "buttons": null,
+        "iaf": null,
+        "iafTier": null,
+        "rating": null,
+        "iafSamples": 0
       }
     },
     {
@@ -10104,7 +10104,7 @@
         "modelId": "PW517",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 6.7,
+        "iaf": 6.5,
         "iafTier": "D",
         "rating": "OK",
         "iafSamples": 7
@@ -10354,7 +10354,7 @@
         "modelId": "PW517",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 6.7,
+        "iaf": 6.5,
         "iafTier": "D",
         "rating": "OK",
         "iafSamples": 7
@@ -10530,7 +10530,7 @@
         "modelId": "PW517",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 6.7,
+        "iaf": 6.5,
         "iafTier": "D",
         "rating": "OK",
         "iafSamples": 7
@@ -10718,7 +10718,7 @@
         "modelId": "PW517",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 6.7,
+        "iaf": 6.5,
         "iafTier": "D",
         "rating": "OK",
         "iafSamples": 7
@@ -11067,7 +11067,7 @@
         "modelId": "PW517",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 6.7,
+        "iaf": 6.5,
         "iafTier": "D",
         "rating": "OK",
         "iafSamples": 7
@@ -12697,7 +12697,7 @@
         "modelId": "PW517",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 6.7,
+        "iaf": 6.5,
         "iafTier": "D",
         "rating": "OK",
         "iafSamples": 7
@@ -13333,7 +13333,7 @@
         "tilt": true,
         "iaf": 7.8,
         "iafTier": "D",
-        "max": 324.5,
+        "max": 348.5,
         "maxTier": "B",
         "buttons": 2,
         "eraser": false,
@@ -13586,14 +13586,14 @@
       "pen": null,
       "penFacts": {
         "tilt": true,
-        "iaf": 6.7,
+        "iaf": 6.5,
         "iafTier": "D",
-        "max": 217.5,
+        "max": 220.7,
         "maxTier": "C",
         "buttons": 2,
         "eraser": false,
         "includedWith": 18,
-        "compatibleWith": 1
+        "compatibleWith": 2
       }
     },
     {
@@ -13671,14 +13671,14 @@
       "pen": null,
       "penFacts": {
         "tilt": true,
-        "iaf": 8.5,
+        "iaf": 6.9,
         "iafTier": "D",
-        "max": 567.5,
-        "maxTier": "S",
+        "max": 411.5,
+        "maxTier": "A",
         "buttons": 2,
         "eraser": false,
         "includedWith": 1,
-        "compatibleWith": 18
+        "compatibleWith": 20
       }
     },
     {
@@ -13756,9 +13756,9 @@
       "pen": null,
       "penFacts": {
         "tilt": true,
-        "iaf": 8.7,
+        "iaf": 7.9,
         "iafTier": "D",
-        "max": 751.4,
+        "max": 536.7,
         "maxTier": "S",
         "buttons": 2,
         "eraser": true,
@@ -13841,14 +13841,14 @@
       "pen": null,
       "penFacts": {
         "tilt": true,
-        "iaf": 5.6,
+        "iaf": 5.2,
         "iafTier": "C",
-        "max": 484.9,
+        "max": 485,
         "maxTier": "A",
         "buttons": 3,
         "eraser": true,
         "includedWith": 6,
-        "compatibleWith": 1
+        "compatibleWith": 3
       }
     },
     {
@@ -13930,10 +13930,10 @@
         "iafTier": null,
         "max": null,
         "maxTier": null,
-        "buttons": null,
-        "eraser": null,
+        "buttons": 3,
+        "eraser": false,
         "includedWith": 1,
-        "compatibleWith": 0
+        "compatibleWith": 1
       }
     },
     {
@@ -14096,14 +14096,14 @@
       "pen": null,
       "penFacts": {
         "tilt": true,
-        "iaf": 3.9,
-        "iafTier": "B",
-        "max": 538.5,
+        "iaf": 4.9,
+        "iafTier": "C",
+        "max": 505,
         "maxTier": "S",
         "buttons": 2,
         "eraser": false,
         "includedWith": 3,
-        "compatibleWith": 0
+        "compatibleWith": 3
       }
     },
     {
@@ -14181,14 +14181,14 @@
       "pen": null,
       "penFacts": {
         "tilt": true,
-        "iaf": 4,
+        "iaf": 5.6,
         "iafTier": "C",
-        "max": 502,
+        "max": 500,
         "maxTier": "S",
         "buttons": 2,
         "eraser": false,
-        "includedWith": 3,
-        "compatibleWith": 1
+        "includedWith": 4,
+        "compatibleWith": 4
       }
     },
     {
@@ -14362,7 +14362,7 @@
         "max": null,
         "maxTier": null,
         "buttons": 2,
-        "eraser": null,
+        "eraser": false,
         "includedWith": 2,
         "compatibleWith": 0
       }
@@ -14449,7 +14449,7 @@
         "buttons": 1,
         "eraser": false,
         "includedWith": 1,
-        "compatibleWith": 7
+        "compatibleWith": 10
       }
     },
     {
@@ -14534,7 +14534,7 @@
         "buttons": 2,
         "eraser": false,
         "includedWith": 5,
-        "compatibleWith": 4
+        "compatibleWith": 7
       }
     },
     {
@@ -14832,7 +14832,7 @@
         "activeH": null,
         "activeDiagIn": null,
         "activeAreaCm2": null,
-        "pressure": null,
+        "pressure": 8192,
         "tilt": null,
         "reportRate": null,
         "hover": null,
@@ -14871,8 +14871,8 @@
         "iafTier": "B",
         "max": 353.9,
         "maxTier": "B",
-        "buttons": null,
-        "eraser": null,
+        "buttons": 3,
+        "eraser": true,
         "includedWith": 3,
         "compatibleWith": 0
       }
@@ -14971,10 +14971,10 @@
       "modelId": "PD04B",
       "type": "PEN",
       "status": null,
-      "year": null,
-      "released": "",
+      "year": 2025,
+      "released": "2025",
       "audience": null,
-      "family": null,
+      "family": "XP-Pen X3 Pro pen series",
       "familyId": null,
       "rating": "OK",
       "ratingRank": 3,
@@ -15043,8 +15043,8 @@
         "maxTier": "A",
         "buttons": 1,
         "eraser": false,
-        "includedWith": 2,
-        "compatibleWith": 0
+        "includedWith": 1,
+        "compatibleWith": 2
       }
     },
     {
@@ -15052,7 +15052,7 @@
       "kind": "pen",
       "brand": "XPPEN",
       "brandName": "XP-Pen",
-      "name": "XP-Pen X3 Pro",
+      "name": "XP-Pen X3 Pro Smart Chip Stylus (PD21)",
       "modelId": "PD21",
       "type": "PEN",
       "status": null,
@@ -15128,8 +15128,8 @@
         "maxTier": "A",
         "buttons": 2,
         "eraser": true,
-        "includedWith": 14,
-        "compatibleWith": 1
+        "includedWith": 7,
+        "compatibleWith": 6
       }
     },
     {
@@ -15137,7 +15137,7 @@
       "kind": "pen",
       "brand": "XPPEN",
       "brandName": "XP-Pen",
-      "name": "XP-Pen X3 Pro Roller",
+      "name": "XP-Pen X3 Pro Roller Stylus (PD22)",
       "modelId": "PD22",
       "type": "PEN",
       "status": null,
@@ -15222,7 +15222,7 @@
       "kind": "pen",
       "brand": "XPPEN",
       "brandName": "XP-Pen",
-      "name": "XP-Pen X3 Pro Slim",
+      "name": "XP-Pen X3 Pro Slim Stylus (PD51)",
       "modelId": "PD51",
       "type": "PEN",
       "status": null,
@@ -15298,8 +15298,8 @@
         "maxTier": "B",
         "buttons": 2,
         "eraser": false,
-        "includedWith": 7,
-        "compatibleWith": 0
+        "includedWith": 5,
+        "compatibleWith": 5
       }
     },
     {
@@ -15389,7 +15389,7 @@
         "maxTier": "B",
         "buttons": 2,
         "eraser": false,
-        "includedWith": 3,
+        "includedWith": 4,
         "compatibleWith": 0
       }
     },
@@ -15521,13 +15521,13 @@
           {
             "unit": "HUP.0011",
             "value": 7.5,
-            "samples": 1,
+            "samples": 5,
             "source": "measured"
           },
           {
             "unit": "HUP.0015",
             "value": 8.1,
-            "samples": 1,
+            "samples": 5,
             "source": "measured"
           }
         ],
@@ -15535,28 +15535,28 @@
         "max": 8.1,
         "median": 7.8,
         "tier": "D",
-        "samples": 2
+        "samples": 10
       },
       "pressureMax": {
         "units": [
           {
             "unit": "HUP.0011",
-            "value": 175.6,
-            "samples": 1,
-            "source": "estimated"
+            "value": 173.1,
+            "samples": 4,
+            "source": "measured"
           },
           {
             "unit": "HUP.0015",
-            "value": 473.3,
-            "samples": 1,
-            "source": "estimated"
+            "value": 523.8,
+            "samples": 4,
+            "source": "measured"
           }
         ],
-        "min": 175.6,
-        "max": 473.3,
-        "median": 324.5,
+        "min": 173.1,
+        "max": 523.8,
+        "median": 348.5,
         "tier": "B",
-        "samples": 2
+        "samples": 8
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw110",
       "includedWith": [
@@ -15857,7 +15857,7 @@
       "weight": 14,
       "length": 163.7,
       "diameter": 14.3,
-      "iaf": 6.7,
+      "iaf": 6.5,
       "iafSamples": 7,
       "rating": "OK",
       "ratingRank": 3,
@@ -15876,104 +15876,104 @@
       "pressureIaf": {
         "units": [
           {
-            "unit": "HUP.0005",
-            "value": 5.4,
-            "samples": 2,
+            "unit": "HUP.0025",
+            "value": 5.7,
+            "samples": 3,
             "source": "measured"
           },
           {
-            "unit": "HUP.0025",
-            "value": 5.7,
-            "samples": 1,
+            "unit": "HUP.0005",
+            "value": 5.8,
+            "samples": 5,
             "source": "measured"
           },
           {
             "unit": "HUP.0003",
-            "value": 6.3,
-            "samples": 2,
+            "value": 6,
+            "samples": 5,
             "source": "measured"
           },
           {
             "unit": "HUP.0001",
-            "value": 6.7,
-            "samples": 2,
+            "value": 6.5,
+            "samples": 6,
             "source": "measured"
           },
           {
             "unit": "HUP.0019",
-            "value": 7.3,
-            "samples": 2,
+            "value": 6.6,
+            "samples": 6,
             "source": "measured"
           },
           {
             "unit": "HUP.0002",
-            "value": 7.7,
-            "samples": 2,
+            "value": 7.2,
+            "samples": 5,
             "source": "measured"
           },
           {
             "unit": "HUP.0004",
-            "value": 8.2,
-            "samples": 2,
+            "value": 7.4,
+            "samples": 6,
             "source": "measured"
           }
         ],
-        "min": 5.4,
-        "max": 8.2,
-        "median": 6.7,
+        "min": 5.7,
+        "max": 7.4,
+        "median": 6.5,
         "tier": "D",
-        "samples": 13
+        "samples": 36
       },
       "pressureMax": {
         "units": [
           {
             "unit": "HUP.0003",
-            "value": 145.5,
-            "samples": 2,
-            "source": "estimated"
+            "value": 150,
+            "samples": 5,
+            "source": "measured"
           },
           {
             "unit": "HUP.0005",
-            "value": 154.9,
-            "samples": 2,
-            "source": "estimated"
+            "value": 160,
+            "samples": 5,
+            "source": "measured"
           },
           {
             "unit": "HUP.0002",
-            "value": 172.4,
-            "samples": 2,
-            "source": "estimated"
-          },
-          {
-            "unit": "HUP.0025",
-            "value": 217.5,
-            "samples": 1,
-            "source": "estimated"
+            "value": 180,
+            "samples": 5,
+            "source": "measured"
           },
           {
             "unit": "HUP.0004",
-            "value": 231.2,
-            "samples": 2,
-            "source": "estimated"
+            "value": 220.7,
+            "samples": 6,
+            "source": "measured"
+          },
+          {
+            "unit": "HUP.0025",
+            "value": 233.5,
+            "samples": 3,
+            "source": "measured"
           },
           {
             "unit": "HUP.0019",
-            "value": 261.8,
-            "samples": 2,
-            "source": "estimated"
+            "value": 257.3,
+            "samples": 6,
+            "source": "measured"
           },
           {
             "unit": "HUP.0001",
-            "value": 480.7,
-            "samples": 2,
-            "source": "estimated"
+            "value": 441.3,
+            "samples": 6,
+            "source": "measured"
           }
         ],
-        "min": 145.5,
-        "max": 480.7,
-        "median": 217.5,
+        "min": 150,
+        "max": 441.3,
+        "median": 220.7,
         "tier": "C",
-        "samples": 13
+        "samples": 36
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw517",
       "includedWith": [
@@ -16160,6 +16160,16 @@
       ],
       "worksWith": [
         {
+          "id": "huion.tablet.l610",
+          "name": "Inspiroy Frego M",
+          "modelId": "L610",
+          "year": 2024,
+          "type": "PENTABLET",
+          "status": null,
+          "rating": "GOOD",
+          "recommended": true
+        },
+        {
           "id": "huion.tablet.h1061p",
           "name": "Inspiroy 2 L",
           "modelId": "H1061P",
@@ -16191,8 +16201,8 @@
       "weight": 15.5,
       "length": 157.5,
       "diameter": 12,
-      "iaf": 8.5,
-      "iafSamples": 4,
+      "iaf": 6.9,
+      "iafSamples": 3,
       "rating": "GOOD",
       "ratingRank": 2,
       "ratedSince": "2026-11-13",
@@ -16210,68 +16220,56 @@
       "pressureIaf": {
         "units": [
           {
-            "unit": "HUP.0007",
-            "value": 8,
-            "samples": 1,
-            "source": "measured"
-          },
-          {
             "unit": "HUP.0009",
-            "value": 8.1,
-            "samples": 2,
+            "value": 6.8,
+            "samples": 6,
             "source": "measured"
           },
           {
             "unit": "HUP.0006",
-            "value": 8.8,
-            "samples": 2,
+            "value": 6.9,
+            "samples": 6,
             "source": "measured"
           },
           {
             "unit": "HUP.0008",
-            "value": 9.2,
-            "samples": 1,
+            "value": 7.8,
+            "samples": 4,
             "source": "measured"
           }
         ],
-        "min": 8,
-        "max": 9.2,
-        "median": 8.5,
+        "min": 6.8,
+        "max": 7.8,
+        "median": 6.9,
         "tier": "D",
-        "samples": 6
+        "samples": 16
       },
       "pressureMax": {
         "units": [
           {
             "unit": "HUP.0008",
-            "value": 256.4,
-            "samples": 2,
-            "source": "estimated"
-          },
-          {
-            "unit": "HUP.0007",
-            "value": 555.2,
-            "samples": 1,
-            "source": "estimated"
+            "value": 225,
+            "samples": 5,
+            "source": "measured"
           },
           {
             "unit": "HUP.0006",
-            "value": 579.7,
-            "samples": 2,
-            "source": "estimated"
+            "value": 411.5,
+            "samples": 6,
+            "source": "measured"
           },
           {
             "unit": "HUP.0009",
-            "value": 832.6,
-            "samples": 2,
-            "source": "estimated"
+            "value": 565,
+            "samples": 6,
+            "source": "measured"
           }
         ],
-        "min": 256.4,
-        "max": 832.6,
-        "median": 567.5,
-        "tier": "S",
-        "samples": 7
+        "min": 225,
+        "max": 565,
+        "median": 411.5,
+        "tier": "A",
+        "samples": 17
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw550",
       "includedWith": [
@@ -16287,6 +16285,26 @@
         }
       ],
       "worksWith": [
+        {
+          "id": "huion.tablet.l610",
+          "name": "Inspiroy Frego M",
+          "modelId": "L610",
+          "year": 2024,
+          "type": "PENTABLET",
+          "status": null,
+          "rating": "GOOD",
+          "recommended": true
+        },
+        {
+          "id": "huion.tablet.l310",
+          "name": "Inspiroy Frego S L310",
+          "modelId": "L310",
+          "year": 2024,
+          "type": "PENTABLET",
+          "status": null,
+          "rating": "GOOD",
+          "recommended": true
+        },
         {
           "id": "huion.tablet.h1061p",
           "name": "Inspiroy 2 L",
@@ -16489,7 +16507,7 @@
       "weight": 13,
       "length": 157.5,
       "diameter": 9.5,
-      "iaf": 8.7,
+      "iaf": 7.9,
       "iafSamples": 1,
       "rating": "GOOD",
       "ratingRank": 2,
@@ -16509,31 +16527,31 @@
         "units": [
           {
             "unit": "HUP.0007",
-            "value": 8.7,
-            "samples": 1,
+            "value": 7.9,
+            "samples": 5,
             "source": "measured"
           }
         ],
-        "min": 8.7,
-        "max": 8.7,
-        "median": 8.7,
+        "min": 7.9,
+        "max": 7.9,
+        "median": 7.9,
         "tier": "D",
-        "samples": 1
+        "samples": 5
       },
       "pressureMax": {
         "units": [
           {
             "unit": "HUP.0007",
-            "value": 751.4,
-            "samples": 1,
-            "source": "estimated"
+            "value": 536.7,
+            "samples": 5,
+            "source": "measured"
           }
         ],
-        "min": 751.4,
-        "max": 751.4,
-        "median": 751.4,
+        "min": 536.7,
+        "max": 536.7,
+        "median": 536.7,
         "tier": "S",
-        "samples": 1
+        "samples": 5
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw550s",
       "includedWith": [
@@ -16781,8 +16799,8 @@
       "weight": 15.5,
       "length": 157.5,
       "diameter": 11.8,
-      "iaf": 5.6,
-      "iafSamples": 4,
+      "iaf": 5.2,
+      "iafSamples": 6,
       "rating": "EXCELLENT",
       "ratingRank": 0,
       "ratedSince": "2026-11-13",
@@ -16800,68 +16818,92 @@
       "pressureIaf": {
         "units": [
           {
-            "unit": "HUP.0017",
-            "value": 3.9,
+            "unit": "HUP.0028",
+            "value": 3.2,
             "samples": 1,
+            "source": "measured"
+          },
+          {
+            "unit": "HUP.0017",
+            "value": 4.3,
+            "samples": 2,
             "source": "measured"
           },
           {
             "unit": "HUP.0016",
-            "value": 5.5,
-            "samples": 2,
+            "value": 4.9,
+            "samples": 3,
             "source": "measured"
           },
           {
             "unit": "HUP.0014",
-            "value": 5.6,
-            "samples": 2,
+            "value": 5.5,
+            "samples": 3,
             "source": "measured"
           },
           {
-            "unit": "HUP.0018",
-            "value": 5.6,
+            "unit": "HUP.0032",
+            "value": 9.1,
+            "samples": 1,
+            "source": "measured"
+          },
+          {
+            "unit": "HUP.0031",
+            "value": 13.3,
             "samples": 1,
             "source": "measured"
           }
         ],
-        "min": 3.9,
-        "max": 5.6,
-        "median": 5.6,
+        "min": 3.2,
+        "max": 13.3,
+        "median": 5.2,
         "tier": "C",
-        "samples": 6
+        "samples": 11
       },
       "pressureMax": {
         "units": [
           {
-            "unit": "HUP.0016",
-            "value": 453,
-            "samples": 2,
-            "source": "estimated"
-          },
-          {
-            "unit": "HUP.0017",
-            "value": 471.6,
-            "samples": 2,
-            "source": "estimated"
-          },
-          {
-            "unit": "HUP.0018",
-            "value": 498.2,
+            "unit": "HUP.0031",
+            "value": 400,
             "samples": 1,
-            "source": "estimated"
+            "source": "measured"
+          },
+          {
+            "unit": "HUP.0016",
+            "value": 450,
+            "samples": 3,
+            "source": "measured"
+          },
+          {
+            "unit": "HUP.0028",
+            "value": 480,
+            "samples": 1,
+            "source": "measured"
+          },
+          {
+            "unit": "HUP.0032",
+            "value": 490,
+            "samples": 1,
+            "source": "measured"
           },
           {
             "unit": "HUP.0014",
-            "value": 515.9,
-            "samples": 2,
-            "source": "estimated"
+            "value": 495,
+            "samples": 3,
+            "source": "measured"
+          },
+          {
+            "unit": "HUP.0017",
+            "value": 505,
+            "samples": 3,
+            "source": "measured"
           }
         ],
-        "min": 453,
-        "max": 515.9,
-        "median": 484.9,
+        "min": 400,
+        "max": 505,
+        "median": 485,
         "tier": "A",
-        "samples": 7
+        "samples": 12
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw600",
       "includedWith": [
@@ -16928,6 +16970,26 @@
       ],
       "worksWith": [
         {
+          "id": "huion.tablet.gs2203",
+          "name": "Kamvas 22 GEN3",
+          "modelId": "GS2203",
+          "year": 2026,
+          "type": "PENDISPLAY",
+          "status": null,
+          "rating": "VERY GOOD",
+          "recommended": true
+        },
+        {
+          "id": "huion.tablet.gs1563",
+          "name": "Kamvas 16 GEN3",
+          "modelId": "GS1563",
+          "year": 2025,
+          "type": "PENDISPLAY",
+          "status": null,
+          "rating": "VERY GOOD",
+          "recommended": true
+        },
+        {
           "id": "huion.tablet.gs1333",
           "name": "Kamvas 13 GEN3",
           "modelId": "GS1333",
@@ -16950,8 +17012,8 @@
       "tech": "PASSIVE_EMR",
       "pressure": 16384,
       "tilt": true,
-      "buttons": null,
-      "eraser": null,
+      "buttons": 3,
+      "eraser": false,
       "wheel": null,
       "rotation": null,
       "hover": null,
@@ -16990,7 +17052,18 @@
           "recommended": true
         }
       ],
-      "worksWith": []
+      "worksWith": [
+        {
+          "id": "huion.tablet.rds130",
+          "name": "Kamvas 13 (Gen 3) SE",
+          "modelId": "RDS-130",
+          "year": 2025,
+          "type": "PENDISPLAY",
+          "status": null,
+          "rating": null,
+          "recommended": false
+        }
+      ]
     },
     {
       "id": "huion.pen.pw600c",
@@ -17053,7 +17126,7 @@
       "modelId": "PW600L",
       "family": "Huion PW600 pen series",
       "year": 2024,
-      "tech": null,
+      "tech": "PASSIVE_EMR",
       "pressure": 16384,
       "tilt": true,
       "buttons": 2,
@@ -17065,8 +17138,8 @@
       "weight": 13,
       "length": 157.5,
       "diameter": 9.5,
-      "iaf": 3.9,
-      "iafSamples": 2,
+      "iaf": 4.9,
+      "iafSamples": 3,
       "rating": "EXCELLENT",
       "ratingRank": 0,
       "ratedSince": "2026-11-13",
@@ -17085,43 +17158,55 @@
         "units": [
           {
             "unit": "HUP.0020",
-            "value": 2.8,
-            "samples": 2,
+            "value": 4,
+            "samples": 3,
+            "source": "measured"
+          },
+          {
+            "unit": "HUP.0030",
+            "value": 4.9,
+            "samples": 1,
             "source": "measured"
           },
           {
             "unit": "HUP.0018",
-            "value": 5,
-            "samples": 1,
-            "source": "estimated"
+            "value": 5.4,
+            "samples": 2,
+            "source": "measured"
           }
         ],
-        "min": 2.8,
-        "max": 5,
-        "median": 3.9,
-        "tier": "B",
-        "samples": 3
+        "min": 4,
+        "max": 5.4,
+        "median": 4.9,
+        "tier": "C",
+        "samples": 6
       },
       "pressureMax": {
         "units": [
           {
             "unit": "HUP.0020",
-            "value": 519.7,
-            "samples": 2,
-            "source": "estimated"
+            "value": 505,
+            "samples": 3,
+            "source": "measured"
           },
           {
             "unit": "HUP.0018",
-            "value": 557.3,
+            "value": 505,
+            "samples": 3,
+            "source": "measured"
+          },
+          {
+            "unit": "HUP.0030",
+            "value": 510,
             "samples": 1,
-            "source": "estimated"
+            "source": "measured"
           }
         ],
-        "min": 519.7,
-        "max": 557.3,
-        "median": 538.5,
+        "min": 505,
+        "max": 510,
+        "median": 505,
         "tier": "S",
-        "samples": 3
+        "samples": 7
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw600l",
       "includedWith": [
@@ -17156,7 +17241,38 @@
           "recommended": true
         }
       ],
-      "worksWith": []
+      "worksWith": [
+        {
+          "id": "huion.tablet.q640m",
+          "name": "Inspiroy Dial 2 V2",
+          "modelId": "Q640M",
+          "year": 2026,
+          "type": "PENTABLET",
+          "status": null,
+          "rating": "VERY GOOD",
+          "recommended": true
+        },
+        {
+          "id": "huion.tablet.rds130",
+          "name": "Kamvas 13 (Gen 3) SE",
+          "modelId": "RDS-130",
+          "year": 2025,
+          "type": "PENDISPLAY",
+          "status": null,
+          "rating": null,
+          "recommended": false
+        },
+        {
+          "id": "huion.tablet.gt156v2",
+          "name": "Kamvas Pro 16 V2",
+          "modelId": "GT156V2",
+          "year": 2025,
+          "type": "PENDISPLAY",
+          "status": null,
+          "rating": "GOOD",
+          "recommended": true
+        }
+      ]
     },
     {
       "id": "huion.pen.pw600s",
@@ -17178,8 +17294,8 @@
       "weight": null,
       "length": null,
       "diameter": null,
-      "iaf": 4,
-      "iafSamples": 1,
+      "iaf": 5.6,
+      "iafSamples": 2,
       "rating": "EXCELLENT",
       "ratingRank": 0,
       "ratedSince": "2026-11-13",
@@ -17198,31 +17314,43 @@
         "units": [
           {
             "unit": "HUP.0010",
-            "value": 4,
-            "samples": 2,
+            "value": 3.7,
+            "samples": 3,
+            "source": "measured"
+          },
+          {
+            "unit": "HUP.0029",
+            "value": 7.4,
+            "samples": 1,
             "source": "measured"
           }
         ],
-        "min": 4,
-        "max": 4,
-        "median": 4,
+        "min": 3.7,
+        "max": 7.4,
+        "median": 5.6,
         "tier": "C",
-        "samples": 2
+        "samples": 4
       },
       "pressureMax": {
         "units": [
           {
+            "unit": "HUP.0029",
+            "value": 500,
+            "samples": 1,
+            "source": "measured"
+          },
+          {
             "unit": "HUP.0010",
-            "value": 502,
-            "samples": 2,
-            "source": "estimated"
+            "value": 500,
+            "samples": 3,
+            "source": "measured"
           }
         ],
-        "min": 502,
-        "max": 502,
-        "median": 502,
+        "min": 500,
+        "max": 500,
+        "median": 500,
         "tier": "S",
-        "samples": 2
+        "samples": 4
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw600s",
       "includedWith": [
@@ -17255,9 +17383,49 @@
           "status": null,
           "rating": "EXCELLENT",
           "recommended": true
+        },
+        {
+          "id": "huion.tablet.gt2701",
+          "name": "Kamvas Pro 27",
+          "modelId": "GT2701",
+          "year": 2024,
+          "type": "PENDISPLAY",
+          "status": null,
+          "rating": "EXCELLENT",
+          "recommended": true
         }
       ],
       "worksWith": [
+        {
+          "id": "huion.tablet.q640m",
+          "name": "Inspiroy Dial 2 V2",
+          "modelId": "Q640M",
+          "year": 2026,
+          "type": "PENTABLET",
+          "status": null,
+          "rating": "VERY GOOD",
+          "recommended": true
+        },
+        {
+          "id": "huion.tablet.gs2203",
+          "name": "Kamvas 22 GEN3",
+          "modelId": "GS2203",
+          "year": 2026,
+          "type": "PENDISPLAY",
+          "status": null,
+          "rating": "VERY GOOD",
+          "recommended": true
+        },
+        {
+          "id": "huion.tablet.gs1563",
+          "name": "Kamvas 16 GEN3",
+          "modelId": "GS1563",
+          "year": 2025,
+          "type": "PENDISPLAY",
+          "status": null,
+          "rating": "VERY GOOD",
+          "recommended": true
+        },
         {
           "id": "huion.tablet.gs1333",
           "name": "Kamvas 13 GEN3",
@@ -17590,7 +17758,7 @@
       "pressure": 8192,
       "tilt": true,
       "buttons": 2,
-      "eraser": null,
+      "eraser": false,
       "wheel": null,
       "rotation": null,
       "hover": null,
@@ -17655,7 +17823,7 @@
       "modelId": "CP-913",
       "family": "Wacom CP pen series",
       "year": 2020,
-      "tech": null,
+      "tech": "PASSIVE_EMR",
       "pressure": 4096,
       "tilt": null,
       "buttons": 1,
@@ -17784,6 +17952,36 @@
           "recommended": true
         },
         {
+          "id": "wacom.tablet.ptk870",
+          "name": "Intuos Pro 2025 Large",
+          "modelId": "PTK-870",
+          "year": 2025,
+          "type": "PENTABLET",
+          "status": "ACTIVE",
+          "rating": "EXCELLENT",
+          "recommended": true
+        },
+        {
+          "id": "wacom.tablet.ptk670",
+          "name": "Intuos Pro 2025 Medium",
+          "modelId": "PTK-670",
+          "year": 2025,
+          "type": "PENTABLET",
+          "status": "ACTIVE",
+          "rating": "EXCELLENT",
+          "recommended": true
+        },
+        {
+          "id": "wacom.tablet.ptk470",
+          "name": "Intuos Pro 2025 Small",
+          "modelId": "PTK-470",
+          "year": 2025,
+          "type": "PENTABLET",
+          "status": "ACTIVE",
+          "rating": "EXCELLENT",
+          "recommended": true
+        },
+        {
           "id": "wacom.tablet.dtha116",
           "name": "Wacom MovinkPad 11",
           "modelId": "DTH-A116",
@@ -17843,7 +18041,7 @@
       "modelId": "CP-923",
       "family": "Wacom CP pen series",
       "year": 2023,
-      "tech": null,
+      "tech": "PASSIVE_EMR",
       "pressure": 4096,
       "tilt": null,
       "buttons": 2,
@@ -18006,6 +18204,36 @@
           "name": "Intuos 2026 Small",
           "modelId": "CTK-4120",
           "year": 2026,
+          "type": "PENTABLET",
+          "status": "ACTIVE",
+          "rating": "EXCELLENT",
+          "recommended": true
+        },
+        {
+          "id": "wacom.tablet.ptk870",
+          "name": "Intuos Pro 2025 Large",
+          "modelId": "PTK-870",
+          "year": 2025,
+          "type": "PENTABLET",
+          "status": "ACTIVE",
+          "rating": "EXCELLENT",
+          "recommended": true
+        },
+        {
+          "id": "wacom.tablet.ptk670",
+          "name": "Intuos Pro 2025 Medium",
+          "modelId": "PTK-670",
+          "year": 2025,
+          "type": "PENTABLET",
+          "status": "ACTIVE",
+          "rating": "EXCELLENT",
+          "recommended": true
+        },
+        {
+          "id": "wacom.tablet.ptk470",
+          "name": "Intuos Pro 2025 Small",
+          "modelId": "PTK-470",
+          "year": 2025,
           "type": "PENTABLET",
           "status": "ACTIVE",
           "rating": "EXCELLENT",
@@ -18738,11 +18966,11 @@
       "modelId": "3BUTTONV2",
       "family": "Xencelabs Pen V2 series",
       "year": 2023,
-      "tech": null,
-      "pressure": null,
+      "tech": "PASSIVE_EMR",
+      "pressure": 8192,
       "tilt": null,
-      "buttons": null,
-      "eraser": null,
+      "buttons": 3,
+      "eraser": true,
       "wheel": null,
       "rotation": null,
       "hover": null,
@@ -18863,7 +19091,7 @@
       "modelId": "P05",
       "family": null,
       "year": 2018,
-      "tech": null,
+      "tech": "PASSIVE_EMR",
       "pressure": 8192,
       "tilt": null,
       "buttons": 2,
@@ -19028,9 +19256,9 @@
       "brandName": "XP-Pen",
       "name": "X3 Note Pad Pen",
       "modelId": "PD04B",
-      "family": null,
-      "year": null,
-      "tech": null,
+      "family": "XP-Pen X3 Pro pen series",
+      "year": 2025,
+      "tech": "PASSIVE_EMR",
       "pressure": 16384,
       "tilt": false,
       "buttons": 1,
@@ -19057,7 +19285,7 @@
         }
       ],
       "notes": [],
-      "released": "",
+      "released": "2025",
       "pressureIaf": {
         "units": [
           {
@@ -19099,29 +19327,40 @@
           "status": "ACTIVE",
           "rating": null,
           "recommended": true
-        },
-        {
-          "id": "xppen.tablet.9494g",
-          "name": "Magic Drawing Pad 2024",
-          "modelId": "9494G",
-          "year": 2024,
-          "type": "STANDALONE",
-          "status": "ACTIVE",
-          "rating": "OK",
-          "recommended": true
         }
       ],
-      "worksWith": []
+      "worksWith": [
+        {
+          "id": "xppen.tablet.mt0962b",
+          "name": "Deco Pro MW GEN2",
+          "modelId": "MT0962B",
+          "year": 2023,
+          "type": "PENTABLET",
+          "status": null,
+          "rating": "VERY GOOD",
+          "recommended": true
+        },
+        {
+          "id": "xppen.tablet.mt1592b",
+          "name": "Deco Pro XLW GEN2",
+          "modelId": "MT1592B",
+          "year": 2023,
+          "type": "PENTABLET",
+          "status": null,
+          "rating": "VERY GOOD",
+          "recommended": true
+        }
+      ]
     },
     {
       "id": "xppen.pen.pd21",
       "brand": "XPPEN",
       "brandName": "XP-Pen",
-      "name": "X3 Pro",
+      "name": "X3 Pro Smart Chip Stylus (PD21)",
       "modelId": "PD21",
       "family": "XP-Pen X3 Pro pen series",
       "year": 2023,
-      "tech": null,
+      "tech": "PASSIVE_EMR",
       "pressure": 16384,
       "tilt": true,
       "buttons": 2,
@@ -19252,26 +19491,6 @@
           "recommended": false
         },
         {
-          "id": "xppen.tablet.md140qh",
-          "name": "Artist Ultra 14",
-          "modelId": "MD140QH",
-          "year": 2026,
-          "type": "PENDISPLAY",
-          "status": "AVAILABLE",
-          "rating": null,
-          "recommended": false
-        },
-        {
-          "id": "xppen.tablet.md160uh",
-          "name": "Artist Ultra 16",
-          "modelId": "MD160UH",
-          "year": 2025,
-          "type": "PENDISPLAY",
-          "status": "AVAILABLE",
-          "rating": "VERY GOOD",
-          "recommended": true
-        },
-        {
           "id": "xppen.tablet.md130fh",
           "name": "Artist 13.3 Pro V2",
           "modelId": "MD130FH",
@@ -19330,6 +19549,18 @@
           "status": null,
           "rating": "GOOD",
           "recommended": true
+        }
+      ],
+      "worksWith": [
+        {
+          "id": "xppen.tablet.md180uh",
+          "name": "Artist Pro 19 GEN2",
+          "modelId": "MD180UH",
+          "year": 2024,
+          "type": "PENDISPLAY",
+          "status": null,
+          "rating": "VERY GOOD",
+          "recommended": true
         },
         {
           "id": "xppen.tablet.md140fh",
@@ -19381,29 +19612,17 @@
           "rating": "VERY GOOD",
           "recommended": true
         }
-      ],
-      "worksWith": [
-        {
-          "id": "xppen.tablet.md180uh",
-          "name": "Artist Pro 19 GEN2",
-          "modelId": "MD180UH",
-          "year": 2024,
-          "type": "PENDISPLAY",
-          "status": null,
-          "rating": "VERY GOOD",
-          "recommended": true
-        }
       ]
     },
     {
       "id": "xppen.pen.pd22",
       "brand": "XPPEN",
       "brandName": "XP-Pen",
-      "name": "X3 Pro Roller",
+      "name": "X3 Pro Roller Stylus (PD22)",
       "modelId": "PD22",
       "family": "XP-Pen X3 Pro pen series",
       "year": 2023,
-      "tech": null,
+      "tech": "PASSIVE_EMR",
       "pressure": 16384,
       "tilt": true,
       "buttons": 2,
@@ -19571,11 +19790,11 @@
       "id": "xppen.pen.pd51",
       "brand": "XPPEN",
       "brandName": "XP-Pen",
-      "name": "X3 Pro Slim",
+      "name": "X3 Pro Slim Stylus (PD51)",
       "modelId": "PD51",
       "family": "XP-Pen X3 Pro pen series",
       "year": 2024,
-      "tech": null,
+      "tech": "PASSIVE_EMR",
       "pressure": 16384,
       "tilt": true,
       "buttons": 2,
@@ -19682,26 +19901,6 @@
           "recommended": false
         },
         {
-          "id": "xppen.tablet.md140qh",
-          "name": "Artist Ultra 14",
-          "modelId": "MD140QH",
-          "year": 2026,
-          "type": "PENDISPLAY",
-          "status": "AVAILABLE",
-          "rating": null,
-          "recommended": false
-        },
-        {
-          "id": "xppen.tablet.md160uh",
-          "name": "Artist Ultra 16",
-          "modelId": "MD160UH",
-          "year": 2025,
-          "type": "PENDISPLAY",
-          "status": "AVAILABLE",
-          "rating": "VERY GOOD",
-          "recommended": true
-        },
-        {
           "id": "xppen.tablet.mdp1221",
           "name": "Magic Drawing Pad 2025",
           "modelId": "MDP1221",
@@ -19742,7 +19941,58 @@
           "recommended": false
         }
       ],
-      "worksWith": []
+      "worksWith": [
+        {
+          "id": "xppen.tablet.md140fh",
+          "name": "Artist Pro 14 GEN2",
+          "modelId": "MD140FH",
+          "year": 2023,
+          "type": "PENDISPLAY",
+          "status": null,
+          "rating": "VERY GOOD",
+          "recommended": true
+        },
+        {
+          "id": "xppen.tablet.md160qh",
+          "name": "Artist Pro 16 GEN2",
+          "modelId": "MD160QH",
+          "year": 2023,
+          "type": "PENDISPLAY",
+          "status": null,
+          "rating": "VERY GOOD",
+          "recommended": true
+        },
+        {
+          "id": "xppen.tablet.mt1172b",
+          "name": "Deco Pro LW GEN2",
+          "modelId": "MT1172B",
+          "year": 2023,
+          "type": "PENTABLET",
+          "status": null,
+          "rating": "VERY GOOD",
+          "recommended": true
+        },
+        {
+          "id": "xppen.tablet.mt0962b",
+          "name": "Deco Pro MW GEN2",
+          "modelId": "MT0962B",
+          "year": 2023,
+          "type": "PENTABLET",
+          "status": null,
+          "rating": "VERY GOOD",
+          "recommended": true
+        },
+        {
+          "id": "xppen.tablet.mt1592b",
+          "name": "Deco Pro XLW GEN2",
+          "modelId": "MT1592B",
+          "year": 2023,
+          "type": "PENTABLET",
+          "status": null,
+          "rating": "VERY GOOD",
+          "recommended": true
+        }
+      ]
     },
     {
       "id": "xppen.pen.pd52",
@@ -19752,7 +20002,7 @@
       "modelId": "PD52",
       "family": null,
       "year": 2025,
-      "tech": null,
+      "tech": "PASSIVE_EMR",
       "pressure": 16384,
       "tilt": true,
       "buttons": 2,
@@ -19865,6 +20115,16 @@
           "recommended": false
         },
         {
+          "id": "xppen.tablet.cd161qh",
+          "name": "Artist 16 3rd (2.5K)",
+          "modelId": "CD161QH",
+          "year": 2026,
+          "type": "PENDISPLAY",
+          "status": null,
+          "rating": null,
+          "recommended": false
+        },
+        {
           "id": "xppen.tablet.mdp1311",
           "name": "Magic Pro 13",
           "modelId": "MDP1311",
@@ -19895,7 +20155,7 @@
       "modelId": "PH10B",
       "family": "XP-Pen X3 Elite pen series",
       "year": 2021,
-      "tech": null,
+      "tech": "PASSIVE_EMR",
       "pressure": 8192,
       "tilt": true,
       "buttons": 2,
@@ -20069,6 +20329,194 @@
           "type": "PENTABLET",
           "status": null,
           "rating": "GOOD",
+          "recommended": true
+        }
+      ],
+      "worksWith": []
+    },
+    {
+      "id": "xppen.pen.pd21d",
+      "brand": "XPPEN",
+      "brandName": "XP-Pen",
+      "name": "X3 Pro Smart Chip Stylus (PD21D)",
+      "modelId": "PD21D",
+      "family": "XP-Pen X3 Pro pen series",
+      "year": 2023,
+      "tech": "PASSIVE_EMR",
+      "pressure": 16384,
+      "tilt": null,
+      "buttons": 2,
+      "eraser": true,
+      "wheel": null,
+      "rotation": null,
+      "hover": null,
+      "shape": null,
+      "weight": null,
+      "length": null,
+      "diameter": null,
+      "iaf": null,
+      "iafSamples": 0,
+      "rating": null,
+      "ratingRank": 5,
+      "ratedSince": null,
+      "ratingBasis": null,
+      "history": [],
+      "notes": [],
+      "released": "2023",
+      "pressureIaf": null,
+      "pressureMax": null,
+      "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd21d",
+      "includedWith": [
+        {
+          "id": "xppen.tablet.md140qh",
+          "name": "Artist Ultra 14",
+          "modelId": "MD140QH",
+          "year": 2026,
+          "type": "PENDISPLAY",
+          "status": "AVAILABLE",
+          "rating": null,
+          "recommended": false
+        },
+        {
+          "id": "xppen.tablet.md160uh",
+          "name": "Artist Ultra 16",
+          "modelId": "MD160UH",
+          "year": 2025,
+          "type": "PENDISPLAY",
+          "status": "AVAILABLE",
+          "rating": "VERY GOOD",
+          "recommended": true
+        },
+        {
+          "id": "xppen.tablet.md140fh",
+          "name": "Artist Pro 14 GEN2",
+          "modelId": "MD140FH",
+          "year": 2023,
+          "type": "PENDISPLAY",
+          "status": null,
+          "rating": "VERY GOOD",
+          "recommended": true
+        },
+        {
+          "id": "xppen.tablet.md160qh",
+          "name": "Artist Pro 16 GEN2",
+          "modelId": "MD160QH",
+          "year": 2023,
+          "type": "PENDISPLAY",
+          "status": null,
+          "rating": "VERY GOOD",
+          "recommended": true
+        }
+      ],
+      "worksWith": []
+    },
+    {
+      "id": "xppen.pen.pd21c",
+      "brand": "XPPEN",
+      "brandName": "XP-Pen",
+      "name": "X3 Pro Smart Chip Stylus (PD21C)",
+      "modelId": "PD21C",
+      "family": "XP-Pen X3 Pro pen series",
+      "year": 2023,
+      "tech": "PASSIVE_EMR",
+      "pressure": 16384,
+      "tilt": null,
+      "buttons": null,
+      "eraser": null,
+      "wheel": null,
+      "rotation": null,
+      "hover": null,
+      "shape": null,
+      "weight": null,
+      "length": null,
+      "diameter": null,
+      "iaf": null,
+      "iafSamples": 0,
+      "rating": null,
+      "ratingRank": 5,
+      "ratedSince": null,
+      "ratingBasis": null,
+      "history": [],
+      "notes": [],
+      "released": "2023",
+      "pressureIaf": null,
+      "pressureMax": null,
+      "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd21c",
+      "includedWith": [
+        {
+          "id": "xppen.tablet.mt1172b",
+          "name": "Deco Pro LW GEN2",
+          "modelId": "MT1172B",
+          "year": 2023,
+          "type": "PENTABLET",
+          "status": null,
+          "rating": "VERY GOOD",
+          "recommended": true
+        },
+        {
+          "id": "xppen.tablet.mt0962b",
+          "name": "Deco Pro MW GEN2",
+          "modelId": "MT0962B",
+          "year": 2023,
+          "type": "PENTABLET",
+          "status": null,
+          "rating": "VERY GOOD",
+          "recommended": true
+        },
+        {
+          "id": "xppen.tablet.mt1592b",
+          "name": "Deco Pro XLW GEN2",
+          "modelId": "MT1592B",
+          "year": 2023,
+          "type": "PENTABLET",
+          "status": null,
+          "rating": "VERY GOOD",
+          "recommended": true
+        }
+      ],
+      "worksWith": []
+    },
+    {
+      "id": "xppen.pen.pd04a",
+      "brand": "XPPEN",
+      "brandName": "XP-Pen",
+      "name": "X3 Pro Pencil (original Magic Drawing Pad)",
+      "modelId": "PD04A",
+      "family": "XP-Pen X3 Pro pen series",
+      "year": 2024,
+      "tech": "PASSIVE_EMR",
+      "pressure": 16384,
+      "tilt": null,
+      "buttons": null,
+      "eraser": null,
+      "wheel": null,
+      "rotation": null,
+      "hover": null,
+      "shape": null,
+      "weight": null,
+      "length": null,
+      "diameter": null,
+      "iaf": null,
+      "iafSamples": 0,
+      "rating": null,
+      "ratingRank": 5,
+      "ratedSince": null,
+      "ratingBasis": null,
+      "history": [],
+      "notes": [],
+      "released": "2024",
+      "pressureIaf": null,
+      "pressureMax": null,
+      "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd04a",
+      "includedWith": [
+        {
+          "id": "xppen.tablet.9494g",
+          "name": "Magic Drawing Pad 2024",
+          "modelId": "9494G",
+          "year": 2024,
+          "type": "STANDALONE",
+          "status": "ACTIVE",
+          "rating": "OK",
           "recommended": true
         }
       ],
