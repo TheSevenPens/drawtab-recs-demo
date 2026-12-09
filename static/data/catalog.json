@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-08T04:29:46.411Z",
+  "builtAt": "2026-12-09T18:49:10.614Z",
   "source": {
     "drawTabDataCommit": "1ea54fe",
     "schemaVersion": 1
@@ -372,7 +372,7 @@
         "eraser": "NO",
         "buttons": 3,
         "iaf": 3.7,
-        "iafTier": "B",
+        "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 12
       }
@@ -565,7 +565,7 @@
         "eraser": "NO",
         "buttons": 3,
         "iaf": 3.7,
-        "iafTier": "B",
+        "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 12
       }
@@ -720,7 +720,7 @@
         "eraser": "NO",
         "buttons": 3,
         "iaf": 3.7,
-        "iafTier": "B",
+        "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 12
       }
@@ -858,7 +858,7 @@
         "eraser": "NO",
         "buttons": 3,
         "iaf": 3.7,
-        "iafTier": "B",
+        "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 12
       }
@@ -1019,7 +1019,7 @@
         "eraser": "NO",
         "buttons": 3,
         "iaf": 3.7,
-        "iafTier": "B",
+        "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 12
       }
@@ -1209,7 +1209,7 @@
         "eraser": "NO",
         "buttons": 3,
         "iaf": 3.7,
-        "iafTier": "B",
+        "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 12
       }
@@ -1405,7 +1405,7 @@
         "eraser": "NO",
         "buttons": 3,
         "iaf": 3.7,
-        "iafTier": "B",
+        "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 12
       }
@@ -1595,7 +1595,7 @@
         "eraser": "NO",
         "buttons": 3,
         "iaf": 3.7,
-        "iafTier": "B",
+        "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 12
       }
@@ -1783,7 +1783,7 @@
         "eraser": "NO",
         "buttons": 3,
         "iaf": 3.7,
-        "iafTier": "B",
+        "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 12
       }
@@ -2026,7 +2026,7 @@
         "eraser": "YES",
         "buttons": 3,
         "iaf": 5.2,
-        "iafTier": "C",
+        "iafTier": "B",
         "rating": "EXCELLENT",
         "iafSamples": 6
       }
@@ -2167,7 +2167,7 @@
         "eraser": "YES",
         "buttons": 3,
         "iaf": 5.2,
-        "iafTier": "C",
+        "iafTier": "B",
         "rating": "EXCELLENT",
         "iafSamples": 6
       }
@@ -2331,7 +2331,7 @@
         "eraser": "NO",
         "buttons": 3,
         "iaf": 3.7,
-        "iafTier": "B",
+        "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 12
       }
@@ -2481,7 +2481,7 @@
         "eraser": "NO",
         "buttons": 3,
         "iaf": 3.7,
-        "iafTier": "B",
+        "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 12
       }
@@ -2681,7 +2681,7 @@
         "eraser": "NO",
         "buttons": 3,
         "iaf": 3.7,
-        "iafTier": "B",
+        "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 12
       }
@@ -2837,7 +2837,7 @@
         "eraser": "YES",
         "buttons": 2,
         "iaf": 3.8,
-        "iafTier": "B",
+        "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 7
       }
@@ -2991,7 +2991,7 @@
         "eraser": "YES",
         "buttons": 2,
         "iaf": 3.8,
-        "iafTier": "B",
+        "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 7
       }
@@ -3139,7 +3139,7 @@
         "eraser": "YES",
         "buttons": 2,
         "iaf": 3.8,
-        "iafTier": "B",
+        "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 7
       }
@@ -3299,7 +3299,7 @@
         "eraser": "YES",
         "buttons": 2,
         "iaf": 3.8,
-        "iafTier": "B",
+        "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 7
       }
@@ -3442,7 +3442,7 @@
         "eraser": "YES",
         "buttons": 3,
         "iaf": 5.2,
-        "iafTier": "C",
+        "iafTier": "B",
         "rating": "EXCELLENT",
         "iafSamples": 6
       }
@@ -3589,7 +3589,7 @@
         "eraser": "YES",
         "buttons": 3,
         "iaf": 5.2,
-        "iafTier": "C",
+        "iafTier": "B",
         "rating": "EXCELLENT",
         "iafSamples": 6
       }
@@ -3763,7 +3763,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 4.9,
-        "iafTier": "C",
+        "iafTier": "B",
         "rating": "EXCELLENT",
         "iafSamples": 3
       }
@@ -4167,7 +4167,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 4.9,
-        "iafTier": "C",
+        "iafTier": "B",
         "rating": "EXCELLENT",
         "iafSamples": 3
       }
@@ -4351,7 +4351,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 4.9,
-        "iafTier": "C",
+        "iafTier": "B",
         "rating": "EXCELLENT",
         "iafSamples": 3
       }
@@ -4551,7 +4551,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 2.5,
-        "iafTier": "B",
+        "iafTier": "A",
         "rating": "VERY GOOD",
         "iafSamples": 1
       }
@@ -4735,7 +4735,7 @@
         "eraser": "YES",
         "buttons": 2,
         "iaf": 4,
-        "iafTier": "C",
+        "iafTier": "B",
         "rating": "VERY GOOD",
         "iafSamples": 6
       }
@@ -5292,7 +5292,7 @@
         "eraser": "YES",
         "buttons": 3,
         "iaf": 2.9,
-        "iafTier": "B",
+        "iafTier": "A",
         "rating": "OK",
         "iafSamples": 3
       }
@@ -5898,7 +5898,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 6.5,
-        "iafTier": "D",
+        "iafTier": "C",
         "rating": "OK",
         "iafSamples": 7
       }
@@ -6404,7 +6404,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 5.8,
-        "iafTier": "C",
+        "iafTier": "B",
         "rating": "GOOD",
         "iafSamples": 4
       }
@@ -6590,7 +6590,7 @@
         "eraser": "YES",
         "buttons": 2,
         "iaf": 7.9,
-        "iafTier": "D",
+        "iafTier": "C",
         "rating": "GOOD",
         "iafSamples": 1
       }
@@ -6738,7 +6738,7 @@
         "eraser": "YES",
         "buttons": 2,
         "iaf": 7.9,
-        "iafTier": "D",
+        "iafTier": "C",
         "rating": "GOOD",
         "iafSamples": 1
       }
@@ -6928,7 +6928,7 @@
         "eraser": "YES",
         "buttons": 3,
         "iaf": 2.9,
-        "iafTier": "B",
+        "iafTier": "A",
         "rating": "OK",
         "iafSamples": 3
       }
@@ -7102,7 +7102,7 @@
         "eraser": "YES",
         "buttons": 2,
         "iaf": 4,
-        "iafTier": "C",
+        "iafTier": "B",
         "rating": "VERY GOOD",
         "iafSamples": 6
       }
@@ -7244,7 +7244,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 7.8,
-        "iafTier": "D",
+        "iafTier": "C",
         "rating": "OK",
         "iafSamples": 2
       }
@@ -7428,7 +7428,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 5.2,
-        "iafTier": "C",
+        "iafTier": "B",
         "rating": "GOOD",
         "iafSamples": 4
       }
@@ -7553,7 +7553,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 5.2,
-        "iafTier": "C",
+        "iafTier": "B",
         "rating": "GOOD",
         "iafSamples": 4
       }
@@ -7694,7 +7694,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 6.5,
-        "iafTier": "D",
+        "iafTier": "C",
         "rating": "OK",
         "iafSamples": 7
       }
@@ -7887,7 +7887,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 6.5,
-        "iafTier": "D",
+        "iafTier": "C",
         "rating": "OK",
         "iafSamples": 7
       }
@@ -8063,7 +8063,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 5.2,
-        "iafTier": "C",
+        "iafTier": "B",
         "rating": "GOOD",
         "iafSamples": 4
       }
@@ -8212,7 +8212,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 5.2,
-        "iafTier": "C",
+        "iafTier": "B",
         "rating": "GOOD",
         "iafSamples": 4
       }
@@ -8380,7 +8380,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 5.2,
-        "iafTier": "C",
+        "iafTier": "B",
         "rating": "GOOD",
         "iafSamples": 4
       }
@@ -8522,7 +8522,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 5.2,
-        "iafTier": "C",
+        "iafTier": "B",
         "rating": "GOOD",
         "iafSamples": 4
       }
@@ -8666,7 +8666,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 5.8,
-        "iafTier": "C",
+        "iafTier": "B",
         "rating": "OK",
         "iafSamples": 4
       }
@@ -8827,7 +8827,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 5.8,
-        "iafTier": "C",
+        "iafTier": "B",
         "rating": "OK",
         "iafSamples": 4
       }
@@ -8949,7 +8949,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 5.2,
-        "iafTier": "C",
+        "iafTier": "B",
         "rating": "OK",
         "iafSamples": 4
       }
@@ -9087,7 +9087,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 5.2,
-        "iafTier": "C",
+        "iafTier": "B",
         "rating": "OK",
         "iafSamples": 4
       }
@@ -9272,7 +9272,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 9.3,
-        "iafTier": "D",
+        "iafTier": "C",
         "rating": "OK",
         "iafSamples": 4
       }
@@ -9416,7 +9416,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 2.8,
-        "iafTier": "B",
+        "iafTier": "A",
         "rating": "VERY GOOD",
         "iafSamples": 4
       }
@@ -9711,7 +9711,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 6.6,
-        "iafTier": "D",
+        "iafTier": "C",
         "rating": "OK",
         "iafSamples": 4
       }
@@ -9909,7 +9909,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 7.8,
-        "iafTier": "D",
+        "iafTier": "C",
         "rating": "OK",
         "iafSamples": 2
       }
@@ -10105,7 +10105,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 6.5,
-        "iafTier": "D",
+        "iafTier": "C",
         "rating": "OK",
         "iafSamples": 7
       }
@@ -10355,7 +10355,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 6.5,
-        "iafTier": "D",
+        "iafTier": "C",
         "rating": "OK",
         "iafSamples": 7
       }
@@ -10531,7 +10531,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 6.5,
-        "iafTier": "D",
+        "iafTier": "C",
         "rating": "OK",
         "iafSamples": 7
       }
@@ -10719,7 +10719,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 6.5,
-        "iafTier": "D",
+        "iafTier": "C",
         "rating": "OK",
         "iafSamples": 7
       }
@@ -10898,7 +10898,7 @@
         "eraser": "NO",
         "buttons": 1,
         "iaf": 9.9,
-        "iafTier": "D",
+        "iafTier": "C",
         "rating": "OK",
         "iafSamples": 4
       }
@@ -11068,7 +11068,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 6.5,
-        "iafTier": "D",
+        "iafTier": "C",
         "rating": "OK",
         "iafSamples": 7
       }
@@ -11253,7 +11253,7 @@
         "eraser": "YES",
         "buttons": 2,
         "iaf": 3.8,
-        "iafTier": "B",
+        "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 7
       }
@@ -11422,7 +11422,7 @@
         "eraser": "YES",
         "buttons": 2,
         "iaf": 3.8,
-        "iafTier": "B",
+        "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 7
       }
@@ -11586,7 +11586,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 8.9,
-        "iafTier": "D",
+        "iafTier": "C",
         "rating": "OK",
         "iafSamples": 1
       }
@@ -11764,7 +11764,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 9.3,
-        "iafTier": "D",
+        "iafTier": "C",
         "rating": "OK",
         "iafSamples": 4
       }
@@ -11967,7 +11967,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 9.3,
-        "iafTier": "D",
+        "iafTier": "C",
         "rating": "OK",
         "iafSamples": 4
       }
@@ -12145,7 +12145,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 9.3,
-        "iafTier": "D",
+        "iafTier": "C",
         "rating": "OK",
         "iafSamples": 4
       }
@@ -12328,7 +12328,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 9.3,
-        "iafTier": "D",
+        "iafTier": "C",
         "rating": "OK",
         "iafSamples": 4
       }
@@ -12510,7 +12510,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 5.2,
-        "iafTier": "C",
+        "iafTier": "B",
         "rating": "GOOD",
         "iafSamples": 4
       }
@@ -12698,7 +12698,7 @@
         "eraser": "NO",
         "buttons": 2,
         "iaf": 6.5,
-        "iafTier": "D",
+        "iafTier": "C",
         "rating": "OK",
         "iafSamples": 7
       }
@@ -13077,7 +13077,7 @@
         "eraser": "NO",
         "buttons": 1,
         "iaf": 1.5,
-        "iafTier": "A",
+        "iafTier": "S",
         "rating": "OK",
         "iafSamples": 1
       }
@@ -13332,9 +13332,9 @@
       "penFacts": {
         "tilt": true,
         "iaf": 7.8,
-        "iafTier": "D",
+        "iafTier": "C",
         "max": 348.5,
-        "maxTier": "B",
+        "maxTier": "A",
         "buttons": 2,
         "eraser": false,
         "includedWith": 3,
@@ -13502,9 +13502,9 @@
       "penFacts": {
         "tilt": true,
         "iaf": 8.9,
-        "iafTier": "D",
+        "iafTier": "C",
         "max": 244.3,
-        "maxTier": "C",
+        "maxTier": "B",
         "buttons": 2,
         "eraser": false,
         "includedWith": 9,
@@ -13587,9 +13587,9 @@
       "penFacts": {
         "tilt": true,
         "iaf": 6.5,
-        "iafTier": "D",
+        "iafTier": "C",
         "max": 220.7,
-        "maxTier": "C",
+        "maxTier": "B",
         "buttons": 2,
         "eraser": false,
         "includedWith": 18,
@@ -13672,9 +13672,9 @@
       "penFacts": {
         "tilt": true,
         "iaf": 6.9,
-        "iafTier": "D",
+        "iafTier": "C",
         "max": 411.5,
-        "maxTier": "A",
+        "maxTier": "S",
         "buttons": 2,
         "eraser": false,
         "includedWith": 1,
@@ -13757,7 +13757,7 @@
       "penFacts": {
         "tilt": true,
         "iaf": 7.9,
-        "iafTier": "D",
+        "iafTier": "C",
         "max": 536.7,
         "maxTier": "S",
         "buttons": 2,
@@ -13842,9 +13842,9 @@
       "penFacts": {
         "tilt": true,
         "iaf": 5.2,
-        "iafTier": "C",
+        "iafTier": "B",
         "max": 485,
-        "maxTier": "A",
+        "maxTier": "S",
         "buttons": 3,
         "eraser": true,
         "includedWith": 6,
@@ -14097,7 +14097,7 @@
       "penFacts": {
         "tilt": true,
         "iaf": 4.9,
-        "iafTier": "C",
+        "iafTier": "B",
         "max": 505,
         "maxTier": "S",
         "buttons": 2,
@@ -14182,7 +14182,7 @@
       "penFacts": {
         "tilt": true,
         "iaf": 5.6,
-        "iafTier": "C",
+        "iafTier": "B",
         "max": 500,
         "maxTier": "S",
         "buttons": 2,
@@ -14267,7 +14267,7 @@
       "penFacts": {
         "tilt": true,
         "iaf": 3.7,
-        "iafTier": "B",
+        "iafTier": "A",
         "max": 615.9,
         "maxTier": "S",
         "buttons": 3,
@@ -14443,9 +14443,9 @@
       "penFacts": {
         "tilt": null,
         "iaf": 9.9,
-        "iafTier": "D",
+        "iafTier": "C",
         "max": 333.4,
-        "maxTier": "B",
+        "maxTier": "A",
         "buttons": 1,
         "eraser": false,
         "includedWith": 1,
@@ -14528,9 +14528,9 @@
       "penFacts": {
         "tilt": null,
         "iaf": 9.3,
-        "iafTier": "D",
+        "iafTier": "C",
         "max": 242.4,
-        "maxTier": "C",
+        "maxTier": "B",
         "buttons": 2,
         "eraser": false,
         "includedWith": 5,
@@ -14613,9 +14613,9 @@
       "penFacts": {
         "tilt": true,
         "iaf": 3.8,
-        "iafTier": "B",
+        "iafTier": "A",
         "max": 734.5,
-        "maxTier": "S",
+        "maxTier": "S+",
         "buttons": 2,
         "eraser": true,
         "includedWith": 15,
@@ -14698,9 +14698,9 @@
       "penFacts": {
         "tilt": null,
         "iaf": 5.8,
-        "iafTier": "C",
+        "iafTier": "B",
         "max": 433.6,
-        "maxTier": "A",
+        "maxTier": "S",
         "buttons": 2,
         "eraser": false,
         "includedWith": 4,
@@ -14783,9 +14783,9 @@
       "penFacts": {
         "tilt": null,
         "iaf": 5.2,
-        "iafTier": "C",
+        "iafTier": "B",
         "max": 422.9,
-        "maxTier": "A",
+        "maxTier": "S",
         "buttons": 2,
         "eraser": false,
         "includedWith": 2,
@@ -14868,9 +14868,9 @@
       "penFacts": {
         "tilt": null,
         "iaf": 2.9,
-        "iafTier": "B",
+        "iafTier": "A",
         "max": 353.9,
-        "maxTier": "B",
+        "maxTier": "A",
         "buttons": 3,
         "eraser": true,
         "includedWith": 3,
@@ -14953,9 +14953,9 @@
       "penFacts": {
         "tilt": null,
         "iaf": 6.6,
-        "iafTier": "D",
+        "iafTier": "C",
         "max": 259.3,
-        "maxTier": "C",
+        "maxTier": "B",
         "buttons": 2,
         "eraser": false,
         "includedWith": 6,
@@ -15038,9 +15038,9 @@
       "penFacts": {
         "tilt": false,
         "iaf": 1.5,
-        "iafTier": "A",
+        "iafTier": "S",
         "max": 420,
-        "maxTier": "A",
+        "maxTier": "S",
         "buttons": 1,
         "eraser": false,
         "includedWith": 1,
@@ -15123,9 +15123,9 @@
       "penFacts": {
         "tilt": true,
         "iaf": 4,
-        "iafTier": "C",
+        "iafTier": "B",
         "max": 470,
-        "maxTier": "A",
+        "maxTier": "S",
         "buttons": 2,
         "eraser": true,
         "includedWith": 7,
@@ -15208,9 +15208,9 @@
       "penFacts": {
         "tilt": true,
         "iaf": 2.5,
-        "iafTier": "B",
+        "iafTier": "A",
         "max": 290,
-        "maxTier": "C",
+        "maxTier": "B",
         "buttons": 2,
         "eraser": false,
         "includedWith": 1,
@@ -15293,9 +15293,9 @@
       "penFacts": {
         "tilt": true,
         "iaf": 2.8,
-        "iafTier": "B",
+        "iafTier": "A",
         "max": 367,
-        "maxTier": "B",
+        "maxTier": "A",
         "buttons": 2,
         "eraser": false,
         "includedWith": 5,
@@ -15384,9 +15384,9 @@
       "penFacts": {
         "tilt": true,
         "iaf": 5.8,
-        "iafTier": "C",
+        "iafTier": "B",
         "max": 395,
-        "maxTier": "B",
+        "maxTier": "A",
         "buttons": 2,
         "eraser": false,
         "includedWith": 4,
@@ -15469,9 +15469,9 @@
       "penFacts": {
         "tilt": true,
         "iaf": 5.2,
-        "iafTier": "C",
+        "iafTier": "B",
         "max": 388.6,
-        "maxTier": "B",
+        "maxTier": "A",
         "buttons": 2,
         "eraser": false,
         "includedWith": 8,
@@ -15534,7 +15534,7 @@
         "min": 7.5,
         "max": 8.1,
         "median": 7.8,
-        "tier": "D",
+        "tier": "C",
         "samples": 10
       },
       "pressureMax": {
@@ -15555,7 +15555,7 @@
         "min": 173.1,
         "max": 523.8,
         "median": 348.5,
-        "tier": "B",
+        "tier": "A",
         "samples": 8
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw110",
@@ -15724,7 +15724,7 @@
         "min": 8.9,
         "max": 8.9,
         "median": 8.9,
-        "tier": "D",
+        "tier": "C",
         "samples": 1
       },
       "pressureMax": {
@@ -15739,7 +15739,7 @@
         "min": 244.3,
         "max": 244.3,
         "median": 244.3,
-        "tier": "C",
+        "tier": "B",
         "samples": 1
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw500",
@@ -15921,7 +15921,7 @@
         "min": 5.7,
         "max": 7.4,
         "median": 6.5,
-        "tier": "D",
+        "tier": "C",
         "samples": 36
       },
       "pressureMax": {
@@ -15972,7 +15972,7 @@
         "min": 150,
         "max": 441.3,
         "median": 220.7,
-        "tier": "C",
+        "tier": "B",
         "samples": 36
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw517",
@@ -16241,7 +16241,7 @@
         "min": 6.8,
         "max": 7.8,
         "median": 6.9,
-        "tier": "D",
+        "tier": "C",
         "samples": 16
       },
       "pressureMax": {
@@ -16268,7 +16268,7 @@
         "min": 225,
         "max": 565,
         "median": 411.5,
-        "tier": "A",
+        "tier": "S",
         "samples": 17
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw550",
@@ -16535,7 +16535,7 @@
         "min": 7.9,
         "max": 7.9,
         "median": 7.9,
-        "tier": "D",
+        "tier": "C",
         "samples": 5
       },
       "pressureMax": {
@@ -16857,7 +16857,7 @@
         "min": 3.2,
         "max": 13.3,
         "median": 5.2,
-        "tier": "C",
+        "tier": "B",
         "samples": 11
       },
       "pressureMax": {
@@ -16902,7 +16902,7 @@
         "min": 400,
         "max": 505,
         "median": 485,
-        "tier": "A",
+        "tier": "S",
         "samples": 12
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw600",
@@ -17178,7 +17178,7 @@
         "min": 4,
         "max": 5.4,
         "median": 4.9,
-        "tier": "C",
+        "tier": "B",
         "samples": 6
       },
       "pressureMax": {
@@ -17328,7 +17328,7 @@
         "min": 3.7,
         "max": 7.4,
         "median": 5.6,
-        "tier": "C",
+        "tier": "B",
         "samples": 4
       },
       "pressureMax": {
@@ -17552,7 +17552,7 @@
         "min": 3,
         "max": 5,
         "median": 3.7,
-        "tier": "B",
+        "tier": "A",
         "samples": 18
       },
       "pressureMax": {
@@ -17881,7 +17881,7 @@
         "min": 5.5,
         "max": 12.7,
         "median": 9.9,
-        "tier": "D",
+        "tier": "C",
         "samples": 12
       },
       "pressureMax": {
@@ -17914,7 +17914,7 @@
         "min": 327.2,
         "max": 363.2,
         "median": 333.4,
-        "tier": "B",
+        "tier": "A",
         "samples": 12
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.cp913",
@@ -18099,7 +18099,7 @@
         "min": 8,
         "max": 9.6,
         "median": 9.3,
-        "tier": "D",
+        "tier": "C",
         "samples": 19
       },
       "pressureMax": {
@@ -18132,7 +18132,7 @@
         "min": 199.4,
         "max": 307.5,
         "median": 242.4,
-        "tier": "C",
+        "tier": "B",
         "samples": 15
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.cp923",
@@ -18345,7 +18345,7 @@
         "min": 3.1,
         "max": 4.1,
         "median": 3.8,
-        "tier": "B",
+        "tier": "A",
         "samples": 19
       },
       "pressureMax": {
@@ -18396,7 +18396,7 @@
         "min": 692.3,
         "max": 882.8,
         "median": 734.5,
-        "tier": "S",
+        "tier": "S+",
         "samples": 12
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.kp504e",
@@ -18721,7 +18721,7 @@
         "min": 2.8,
         "max": 12.9,
         "median": 5.8,
-        "tier": "C",
+        "tier": "B",
         "samples": 6
       },
       "pressureMax": {
@@ -18748,7 +18748,7 @@
         "min": 404,
         "max": 609.8,
         "median": 433.6,
-        "tier": "A",
+        "tier": "S",
         "samples": 3
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.lp1100k",
@@ -18862,7 +18862,7 @@
         "min": 3.2,
         "max": 10.5,
         "median": 5.2,
-        "tier": "C",
+        "tier": "B",
         "samples": 4
       },
       "pressureMax": {
@@ -18889,7 +18889,7 @@
         "min": 408.9,
         "max": 444.3,
         "median": 422.9,
-        "tier": "A",
+        "tier": "S",
         "samples": 3
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.lp190k",
@@ -19018,7 +19018,7 @@
         "min": 2.4,
         "max": 3,
         "median": 2.9,
-        "tier": "B",
+        "tier": "A",
         "samples": 3
       },
       "pressureMax": {
@@ -19045,7 +19045,7 @@
         "min": 352.8,
         "max": 463.6,
         "median": 353.9,
-        "tier": "B",
+        "tier": "A",
         "samples": 3
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xencelabs.pen.3buttonv2",
@@ -19149,7 +19149,7 @@
         "min": 6.1,
         "max": 8,
         "median": 6.6,
-        "tier": "D",
+        "tier": "C",
         "samples": 11
       },
       "pressureMax": {
@@ -19182,7 +19182,7 @@
         "min": 250.4,
         "max": 335,
         "median": 259.3,
-        "tier": "C",
+        "tier": "B",
         "samples": 7
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.p05",
@@ -19298,7 +19298,7 @@
         "min": 1.5,
         "max": 1.5,
         "median": 1.5,
-        "tier": "A",
+        "tier": "S",
         "samples": 3
       },
       "pressureMax": {
@@ -19313,7 +19313,7 @@
         "min": 420,
         "max": 420,
         "median": 420,
-        "tier": "A",
+        "tier": "S",
         "samples": 1
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd04b",
@@ -19430,7 +19430,7 @@
         "min": 2.5,
         "max": 5.8,
         "median": 4,
-        "tier": "C",
+        "tier": "B",
         "samples": 17
       },
       "pressureMax": {
@@ -19475,7 +19475,7 @@
         "min": 380,
         "max": 760,
         "median": 470,
-        "tier": "A",
+        "tier": "S",
         "samples": 6
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd21",
@@ -19662,7 +19662,7 @@
         "min": 2.5,
         "max": 2.5,
         "median": 2.5,
-        "tier": "B",
+        "tier": "A",
         "samples": 3
       },
       "pressureMax": {
@@ -19677,7 +19677,7 @@
         "min": 290,
         "max": 290,
         "median": 290,
-        "tier": "C",
+        "tier": "B",
         "samples": 1
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd22",
@@ -19852,7 +19852,7 @@
         "min": 2.5,
         "max": 2.9,
         "median": 2.8,
-        "tier": "B",
+        "tier": "A",
         "samples": 11
       },
       "pressureMax": {
@@ -19885,7 +19885,7 @@
         "min": 290,
         "max": 420,
         "median": 367,
-        "tier": "B",
+        "tier": "A",
         "samples": 4
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd51",
@@ -20066,7 +20066,7 @@
         "min": 3.8,
         "max": 8.5,
         "median": 5.8,
-        "tier": "C",
+        "tier": "B",
         "samples": 8
       },
       "pressureMax": {
@@ -20099,7 +20099,7 @@
         "min": 360,
         "max": 440,
         "median": 395,
-        "tier": "B",
+        "tier": "A",
         "samples": 4
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd52",
@@ -20213,7 +20213,7 @@
         "min": 3.7,
         "max": 9.3,
         "median": 5.2,
-        "tier": "C",
+        "tier": "B",
         "samples": 15
       },
       "pressureMax": {
@@ -20246,7 +20246,7 @@
         "min": 340.3,
         "max": 391.2,
         "median": 388.6,
-        "tier": "B",
+        "tier": "A",
         "samples": 7
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.ph10b",
