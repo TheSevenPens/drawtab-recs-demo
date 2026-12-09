@@ -5,7 +5,7 @@
 
 	let { metric, data }: { metric: PressureMetric; data: PressureRange | null } = $props();
 
-	const DOMAIN = { IAF: 12, MAX: 1000 };
+	const DOMAIN = { IAF: 15, MAX: 1000 };
 	const top = $derived(DOMAIN[metric]);
 	const x = (v: number) => (Math.min(Math.max(v, 0), top) / top) * 100;
 	const pct = (v: number) => `${x(v)}%`;

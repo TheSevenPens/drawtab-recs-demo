@@ -106,25 +106,26 @@ export interface PressureRange {
 	samples: number;
 }
 export type PressureMetric = 'IAF' | 'MAX';
-/** Tier bands, same as the Explorer and the 7P Demos ranking pages. Lower IAF
- * is better; for max pressure the sweet spot is 500–900 gf. */
-export const PRESSURE_BANDS: Record<PressureMetric, { lo: number; hi: number | null; tier: string; word: string }[]> = {
+/** Tier bands, same as the Explorer's src/lib/bands.ts and the 7P Demos ranking
+ * pages: letters only. Lower IAF is better; for max pressure the sweet spot is 400–900 gf. */
+export const PRESSURE_BANDS: Record<PressureMetric, { lo: number; hi: number | null; tier: string }[]> = {
 	IAF: [
-		{ lo: 0, hi: 1, tier: 'S', word: 'super' },
-		{ lo: 1, hi: 2, tier: 'A', word: 'great' },
-		{ lo: 2, hi: 4, tier: 'B', word: 'good' },
-		{ lo: 4, hi: 6, tier: 'C', word: 'ok' },
-		{ lo: 6, hi: 10, tier: 'D', word: 'avoid' },
-		{ lo: 10, hi: null, tier: 'F', word: 'fail' }
+		{ lo: 0, hi: 1, tier: 'S+' },
+		{ lo: 1, hi: 2, tier: 'S' },
+		{ lo: 2, hi: 4, tier: 'A' },
+		{ lo: 4, hi: 6, tier: 'B' },
+		{ lo: 6, hi: 10, tier: 'C' },
+		{ lo: 10, hi: 13, tier: 'D' },
+		{ lo: 13, hi: null, tier: 'F' }
 	],
 	MAX: [
-		{ lo: 0, hi: 100, tier: 'F', word: 'fail' },
-		{ lo: 100, hi: 200, tier: 'D', word: 'avoid' },
-		{ lo: 200, hi: 300, tier: 'C', word: 'ok' },
-		{ lo: 300, hi: 400, tier: 'B', word: 'good' },
-		{ lo: 400, hi: 500, tier: 'A', word: 'great' },
-		{ lo: 500, hi: 900, tier: 'S', word: 'super' },
-		{ lo: 900, hi: null, tier: 'X', word: 'excessive' }
+		{ lo: 0, hi: 100, tier: 'D' },
+		{ lo: 100, hi: 200, tier: 'C' },
+		{ lo: 200, hi: 300, tier: 'B' },
+		{ lo: 300, hi: 400, tier: 'A' },
+		{ lo: 400, hi: 700, tier: 'S' },
+		{ lo: 700, hi: 900, tier: 'S+' },
+		{ lo: 900, hi: null, tier: 'X' }
 	]
 };
 export const PRESSURE_TITLE: Record<PressureMetric, string> = { IAF: 'initial activation force (IAF)', MAX: 'maximum pressure' };
@@ -132,7 +133,6 @@ export const PRESSURE_DEF: Record<PressureMetric, string> = {
 	IAF: 'The lowest physical force at which the pen reports non-zero pressure (above 0%). Lower is better.',
 	MAX: 'The first physical force at which the pen reaches 100% pressure. Higher is better, up to about 900 gf.'
 };
-export const tierWord = (m: PressureMetric, tier: string | null) => PRESSURE_BANDS[m].find((b) => b.tier === tier)?.word ?? null;
 
 export interface TabletRef {
 	id: string;

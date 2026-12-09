@@ -73,8 +73,8 @@ function estimateMax(recs) {
 }
 // Tier bands, same as the Explorer's src/lib/bands.ts and the 7P Demos ranking pages.
 const BANDS = {
-  IAF: [[0, 1, "S"], [1, 2, "A"], [2, 4, "B"], [4, 6, "C"], [6, 10, "D"], [10, null, "F"]],
-  MAX: [[0, 100, "F"], [100, 200, "D"], [200, 300, "C"], [300, 400, "B"], [400, 500, "A"], [500, 900, "S"], [900, null, "X"]],
+  IAF: [[0, 1, "S+"], [1, 2, "S"], [2, 4, "A"], [4, 6, "B"], [6, 10, "C"], [10, 13, "D"], [13, null, "F"]],
+  MAX: [[0, 100, "D"], [100, 200, "C"], [200, 300, "B"], [300, 400, "A"], [400, 700, "S"], [700, 900, "S+"], [900, null, "X"]],
 };
 const tierOf = (metric, v) => BANDS[metric].find(([lo, hi]) => v >= lo && (hi === null || v < hi))?.[2] ?? null;
 const round1 = (v) => Math.round(v * 10) / 10;
