@@ -2,14 +2,14 @@
 	// The pressure section on device and pen pages: IAF and max pressure side
 	// by side, then Seven's note on how far to trust the numbers.
 	import PressureRange from './PressureRange.svelte';
-	import type { Pen } from './catalog';
+	import type { Catalog, Pen } from './catalog';
 
-	let { pen }: { pen: Pen } = $props();
+	let { pen, tiers }: { pen: Pen; tiers: Catalog['pressureTiers'] } = $props();
 </script>
 
 <div class="pair">
-	<PressureRange metric="IAF" data={pen.pressureIaf} />
-	<PressureRange metric="MAX" data={pen.pressureMax} />
+	<PressureRange metric="IAF" data={pen.pressureIaf} bands={tiers.IAF} />
+	<PressureRange metric="MAX" data={pen.pressureMax} bands={tiers.MAX} />
 </div>
 <aside class="caveat">
 	<strong>About these numbers.</strong>

@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-09T18:49:10.614Z",
+  "builtAt": "2026-12-23T04:55:09.647Z",
   "source": {
-    "drawTabDataCommit": "1ea54fe",
+    "drawTabDataCommit": "59e97c6",
     "schemaVersion": 1
   },
   "ratingScale": [
@@ -11,6 +11,82 @@
     "OK",
     "AVOID"
   ],
+  "pressureTiers": {
+    "IAF": [
+      {
+        "lo": 0,
+        "hi": 1,
+        "tier": "S+"
+      },
+      {
+        "lo": 1,
+        "hi": 2,
+        "tier": "S"
+      },
+      {
+        "lo": 2,
+        "hi": 4,
+        "tier": "A"
+      },
+      {
+        "lo": 4,
+        "hi": 6,
+        "tier": "B"
+      },
+      {
+        "lo": 6,
+        "hi": 10,
+        "tier": "C"
+      },
+      {
+        "lo": 10,
+        "hi": 13,
+        "tier": "D"
+      },
+      {
+        "lo": 13,
+        "hi": null,
+        "tier": "F"
+      }
+    ],
+    "MAX": [
+      {
+        "lo": 0,
+        "hi": 100,
+        "tier": "F"
+      },
+      {
+        "lo": 100,
+        "hi": 200,
+        "tier": "D"
+      },
+      {
+        "lo": 200,
+        "hi": 300,
+        "tier": "C"
+      },
+      {
+        "lo": 300,
+        "hi": 400,
+        "tier": "B"
+      },
+      {
+        "lo": 400,
+        "hi": 500,
+        "tier": "A"
+      },
+      {
+        "lo": 500,
+        "hi": 900,
+        "tier": "S"
+      },
+      {
+        "lo": 900,
+        "hi": null,
+        "tier": "X"
+      }
+    ]
+  },
   "items": [
     {
       "id": "wacom.tablet.ctk6120",
@@ -371,7 +447,7 @@
         "modelId": "ACP-500",
         "eraser": "NO",
         "buttons": 3,
-        "iaf": 3.7,
+        "iaf": 3.9,
         "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 12
@@ -564,7 +640,7 @@
         "modelId": "ACP-500",
         "eraser": "NO",
         "buttons": 3,
-        "iaf": 3.7,
+        "iaf": 3.9,
         "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 12
@@ -719,7 +795,7 @@
         "modelId": "ACP-500",
         "eraser": "NO",
         "buttons": 3,
-        "iaf": 3.7,
+        "iaf": 3.9,
         "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 12
@@ -857,7 +933,7 @@
         "modelId": "ACP-500",
         "eraser": "NO",
         "buttons": 3,
-        "iaf": 3.7,
+        "iaf": 3.9,
         "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 12
@@ -1018,7 +1094,7 @@
         "modelId": "ACP-500",
         "eraser": "NO",
         "buttons": 3,
-        "iaf": 3.7,
+        "iaf": 3.9,
         "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 12
@@ -1208,7 +1284,7 @@
         "modelId": "ACP-500",
         "eraser": "NO",
         "buttons": 3,
-        "iaf": 3.7,
+        "iaf": 3.9,
         "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 12
@@ -1404,7 +1480,7 @@
         "modelId": "ACP-500",
         "eraser": "NO",
         "buttons": 3,
-        "iaf": 3.7,
+        "iaf": 3.9,
         "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 12
@@ -1594,7 +1670,7 @@
         "modelId": "ACP-500",
         "eraser": "NO",
         "buttons": 3,
-        "iaf": 3.7,
+        "iaf": 3.9,
         "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 12
@@ -1782,7 +1858,7 @@
         "modelId": "ACP-500",
         "eraser": "NO",
         "buttons": 3,
-        "iaf": 3.7,
+        "iaf": 3.9,
         "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 12
@@ -2330,7 +2406,7 @@
         "modelId": "ACP-500",
         "eraser": "NO",
         "buttons": 3,
-        "iaf": 3.7,
+        "iaf": 3.9,
         "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 12
@@ -2480,7 +2556,7 @@
         "modelId": "ACP-500",
         "eraser": "NO",
         "buttons": 3,
-        "iaf": 3.7,
+        "iaf": 3.9,
         "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 12
@@ -2680,7 +2756,7 @@
         "modelId": "ACP-500",
         "eraser": "NO",
         "buttons": 3,
-        "iaf": 3.7,
+        "iaf": 3.9,
         "iafTier": "A",
         "rating": "EXCELLENT",
         "iafSamples": 12
@@ -2836,10 +2912,10 @@
         "modelId": "KP-504E",
         "eraser": "YES",
         "buttons": 2,
-        "iaf": 3.8,
+        "iaf": 3.7,
         "iafTier": "A",
         "rating": "EXCELLENT",
-        "iafSamples": 7
+        "iafSamples": 8
       }
     },
     {
@@ -2990,10 +3066,10 @@
         "modelId": "KP-504E",
         "eraser": "YES",
         "buttons": 2,
-        "iaf": 3.8,
+        "iaf": 3.7,
         "iafTier": "A",
         "rating": "EXCELLENT",
-        "iafSamples": 7
+        "iafSamples": 8
       }
     },
     {
@@ -3138,10 +3214,10 @@
         "modelId": "KP-504E",
         "eraser": "YES",
         "buttons": 2,
-        "iaf": 3.8,
+        "iaf": 3.7,
         "iafTier": "A",
         "rating": "EXCELLENT",
-        "iafSamples": 7
+        "iafSamples": 8
       }
     },
     {
@@ -3298,10 +3374,10 @@
         "modelId": "KP-504E",
         "eraser": "YES",
         "buttons": 2,
-        "iaf": 3.8,
+        "iaf": 3.7,
         "iafTier": "A",
         "rating": "EXCELLENT",
-        "iafSamples": 7
+        "iafSamples": 8
       }
     },
     {
@@ -8665,8 +8741,8 @@
         "modelId": "LP-1100K",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 5.8,
-        "iafTier": "B",
+        "iaf": 6.8,
+        "iafTier": "C",
         "rating": "OK",
         "iafSamples": 4
       }
@@ -8826,8 +8902,8 @@
         "modelId": "LP-1100K",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 5.8,
-        "iafTier": "B",
+        "iaf": 6.8,
+        "iafTier": "C",
         "rating": "OK",
         "iafSamples": 4
       }
@@ -9271,7 +9347,7 @@
         "modelId": "CP-923",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 9.3,
+        "iaf": 9.5,
         "iafTier": "C",
         "rating": "OK",
         "iafSamples": 4
@@ -10897,8 +10973,8 @@
         "modelId": "CP-913",
         "eraser": "NO",
         "buttons": 1,
-        "iaf": 9.9,
-        "iafTier": "C",
+        "iaf": 10.7,
+        "iafTier": "D",
         "rating": "OK",
         "iafSamples": 4
       }
@@ -11252,10 +11328,10 @@
         "modelId": "KP-504E",
         "eraser": "YES",
         "buttons": 2,
-        "iaf": 3.8,
+        "iaf": 3.7,
         "iafTier": "A",
         "rating": "EXCELLENT",
-        "iafSamples": 7
+        "iafSamples": 8
       }
     },
     {
@@ -11421,10 +11497,10 @@
         "modelId": "KP-504E",
         "eraser": "YES",
         "buttons": 2,
-        "iaf": 3.8,
+        "iaf": 3.7,
         "iafTier": "A",
         "rating": "EXCELLENT",
-        "iafSamples": 7
+        "iafSamples": 8
       }
     },
     {
@@ -11763,7 +11839,7 @@
         "modelId": "CP-923",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 9.3,
+        "iaf": 9.5,
         "iafTier": "C",
         "rating": "OK",
         "iafSamples": 4
@@ -11966,7 +12042,7 @@
         "modelId": "CP-923",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 9.3,
+        "iaf": 9.5,
         "iafTier": "C",
         "rating": "OK",
         "iafSamples": 4
@@ -12144,7 +12220,7 @@
         "modelId": "CP-923",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 9.3,
+        "iaf": 9.5,
         "iafTier": "C",
         "rating": "OK",
         "iafSamples": 4
@@ -12327,7 +12403,7 @@
         "modelId": "CP-923",
         "eraser": "NO",
         "buttons": 2,
-        "iaf": 9.3,
+        "iaf": 9.5,
         "iafTier": "C",
         "rating": "OK",
         "iafSamples": 4
@@ -13333,8 +13409,8 @@
         "tilt": true,
         "iaf": 7.8,
         "iafTier": "C",
-        "max": 348.5,
-        "maxTier": "A",
+        "max": 348.8,
+        "maxTier": "B",
         "buttons": 2,
         "eraser": false,
         "includedWith": 3,
@@ -13503,8 +13579,8 @@
         "tilt": true,
         "iaf": 8.9,
         "iafTier": "C",
-        "max": 244.3,
-        "maxTier": "B",
+        "max": 245,
+        "maxTier": "C",
         "buttons": 2,
         "eraser": false,
         "includedWith": 9,
@@ -13589,7 +13665,7 @@
         "iaf": 6.5,
         "iafTier": "C",
         "max": 220.7,
-        "maxTier": "B",
+        "maxTier": "C",
         "buttons": 2,
         "eraser": false,
         "includedWith": 18,
@@ -13671,10 +13747,10 @@
       "pen": null,
       "penFacts": {
         "tilt": true,
-        "iaf": 6.9,
+        "iaf": 6.8,
         "iafTier": "C",
         "max": 411.5,
-        "maxTier": "S",
+        "maxTier": "A",
         "buttons": 2,
         "eraser": false,
         "includedWith": 1,
@@ -13844,7 +13920,7 @@
         "iaf": 5.2,
         "iafTier": "B",
         "max": 485,
-        "maxTier": "S",
+        "maxTier": "A",
         "buttons": 3,
         "eraser": true,
         "includedWith": 6,
@@ -14102,7 +14178,7 @@
         "maxTier": "S",
         "buttons": 2,
         "eraser": false,
-        "includedWith": 3,
+        "includedWith": 4,
         "compatibleWith": 3
       }
     },
@@ -14266,9 +14342,9 @@
       "pen": null,
       "penFacts": {
         "tilt": true,
-        "iaf": 3.7,
+        "iaf": 3.9,
         "iafTier": "A",
-        "max": 615.9,
+        "max": 626.3,
         "maxTier": "S",
         "buttons": 3,
         "eraser": false,
@@ -14442,9 +14518,9 @@
       "pen": null,
       "penFacts": {
         "tilt": null,
-        "iaf": 9.9,
-        "iafTier": "C",
-        "max": 333.4,
+        "iaf": 10.7,
+        "iafTier": "D",
+        "max": 471.3,
         "maxTier": "A",
         "buttons": 1,
         "eraser": false,
@@ -14527,9 +14603,9 @@
       "pen": null,
       "penFacts": {
         "tilt": null,
-        "iaf": 9.3,
+        "iaf": 9.5,
         "iafTier": "C",
-        "max": 242.4,
+        "max": 341.3,
         "maxTier": "B",
         "buttons": 2,
         "eraser": false,
@@ -14612,10 +14688,10 @@
       "pen": null,
       "penFacts": {
         "tilt": true,
-        "iaf": 3.8,
+        "iaf": 3.7,
         "iafTier": "A",
-        "max": 734.5,
-        "maxTier": "S+",
+        "max": 761.3,
+        "maxTier": "S",
         "buttons": 2,
         "eraser": true,
         "includedWith": 15,
@@ -14697,10 +14773,10 @@
       "pen": null,
       "penFacts": {
         "tilt": null,
-        "iaf": 5.8,
-        "iafTier": "B",
-        "max": 433.6,
-        "maxTier": "S",
+        "iaf": 6.8,
+        "iafTier": "C",
+        "max": 435,
+        "maxTier": "A",
         "buttons": 2,
         "eraser": false,
         "includedWith": 4,
@@ -14784,8 +14860,8 @@
         "tilt": null,
         "iaf": 5.2,
         "iafTier": "B",
-        "max": 422.9,
-        "maxTier": "S",
+        "max": 450,
+        "maxTier": "A",
         "buttons": 2,
         "eraser": false,
         "includedWith": 2,
@@ -14869,8 +14945,8 @@
         "tilt": null,
         "iaf": 2.9,
         "iafTier": "A",
-        "max": 353.9,
-        "maxTier": "A",
+        "max": 355,
+        "maxTier": "B",
         "buttons": 3,
         "eraser": true,
         "includedWith": 3,
@@ -14954,8 +15030,8 @@
         "tilt": null,
         "iaf": 6.6,
         "iafTier": "C",
-        "max": 259.3,
-        "maxTier": "B",
+        "max": 262.5,
+        "maxTier": "C",
         "buttons": 2,
         "eraser": false,
         "includedWith": 6,
@@ -15039,8 +15115,8 @@
         "tilt": false,
         "iaf": 1.5,
         "iafTier": "S",
-        "max": 420,
-        "maxTier": "S",
+        "max": 370,
+        "maxTier": "B",
         "buttons": 1,
         "eraser": false,
         "includedWith": 1,
@@ -15124,8 +15200,8 @@
         "tilt": true,
         "iaf": 4,
         "iafTier": "B",
-        "max": 470,
-        "maxTier": "S",
+        "max": 390,
+        "maxTier": "B",
         "buttons": 2,
         "eraser": true,
         "includedWith": 7,
@@ -15209,8 +15285,8 @@
         "tilt": true,
         "iaf": 2.5,
         "iafTier": "A",
-        "max": 290,
-        "maxTier": "B",
+        "max": 250,
+        "maxTier": "C",
         "buttons": 2,
         "eraser": false,
         "includedWith": 1,
@@ -15294,8 +15370,8 @@
         "tilt": true,
         "iaf": 2.8,
         "iafTier": "A",
-        "max": 367,
-        "maxTier": "A",
+        "max": 333.8,
+        "maxTier": "B",
         "buttons": 2,
         "eraser": false,
         "includedWith": 5,
@@ -15386,7 +15462,7 @@
         "iaf": 5.8,
         "iafTier": "B",
         "max": 395,
-        "maxTier": "A",
+        "maxTier": "B",
         "buttons": 2,
         "eraser": false,
         "includedWith": 4,
@@ -15470,8 +15546,8 @@
         "tilt": true,
         "iaf": 5.2,
         "iafTier": "B",
-        "max": 388.6,
-        "maxTier": "A",
+        "max": 393.8,
+        "maxTier": "B",
         "buttons": 2,
         "eraser": false,
         "includedWith": 8,
@@ -15541,22 +15617,22 @@
         "units": [
           {
             "unit": "HUP.0011",
-            "value": 173.1,
-            "samples": 4,
+            "value": 175,
+            "samples": 5,
             "source": "measured"
           },
           {
             "unit": "HUP.0015",
-            "value": 523.8,
-            "samples": 4,
+            "value": 522.5,
+            "samples": 5,
             "source": "measured"
           }
         ],
-        "min": 173.1,
-        "max": 523.8,
-        "median": 348.5,
-        "tier": "A",
-        "samples": 8
+        "min": 175,
+        "max": 522.5,
+        "median": 348.8,
+        "tier": "B",
+        "samples": 10
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw110",
       "includedWith": [
@@ -15731,15 +15807,15 @@
         "units": [
           {
             "unit": "HUP.0013",
-            "value": 244.3,
+            "value": 245,
             "samples": 1,
-            "source": "estimated"
+            "source": "measured"
           }
         ],
-        "min": 244.3,
-        "max": 244.3,
-        "median": 244.3,
-        "tier": "B",
+        "min": 245,
+        "max": 245,
+        "median": 245,
+        "tier": "C",
         "samples": 1
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw500",
@@ -15972,7 +16048,7 @@
         "min": 150,
         "max": 441.3,
         "median": 220.7,
-        "tier": "B",
+        "tier": "C",
         "samples": 36
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw517",
@@ -16201,7 +16277,7 @@
       "weight": 15.5,
       "length": 157.5,
       "diameter": 12,
-      "iaf": 6.9,
+      "iaf": 6.8,
       "iafSamples": 3,
       "rating": "GOOD",
       "ratingRank": 2,
@@ -16220,14 +16296,14 @@
       "pressureIaf": {
         "units": [
           {
-            "unit": "HUP.0009",
-            "value": 6.8,
-            "samples": 6,
+            "unit": "HUP.0006",
+            "value": 6.3,
+            "samples": 5,
             "source": "measured"
           },
           {
-            "unit": "HUP.0006",
-            "value": 6.9,
+            "unit": "HUP.0009",
+            "value": 6.8,
             "samples": 6,
             "source": "measured"
           },
@@ -16238,11 +16314,11 @@
             "source": "measured"
           }
         ],
-        "min": 6.8,
+        "min": 6.3,
         "max": 7.8,
-        "median": 6.9,
+        "median": 6.8,
         "tier": "C",
-        "samples": 16
+        "samples": 15
       },
       "pressureMax": {
         "units": [
@@ -16268,7 +16344,7 @@
         "min": 225,
         "max": 565,
         "median": 411.5,
-        "tier": "S",
+        "tier": "A",
         "samples": 17
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw550",
@@ -16902,7 +16978,7 @@
         "min": 400,
         "max": 505,
         "median": 485,
-        "tier": "S",
+        "tier": "A",
         "samples": 12
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw600",
@@ -17158,8 +17234,8 @@
         "units": [
           {
             "unit": "HUP.0020",
-            "value": 4,
-            "samples": 3,
+            "value": 4.1,
+            "samples": 2,
             "source": "measured"
           },
           {
@@ -17175,11 +17251,11 @@
             "source": "measured"
           }
         ],
-        "min": 4,
+        "min": 4.1,
         "max": 5.4,
         "median": 4.9,
         "tier": "B",
-        "samples": 6
+        "samples": 5
       },
       "pressureMax": {
         "units": [
@@ -17210,6 +17286,16 @@
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.pen.pw600l",
       "includedWith": [
+        {
+          "id": "huion.tablet.gs1163",
+          "name": "Kamvas 12 (Gen 3)",
+          "modelId": "GS1163",
+          "year": 2026,
+          "type": "PENDISPLAY",
+          "status": null,
+          "rating": null,
+          "recommended": false
+        },
         {
           "id": "huion.tablet.gs2203",
           "name": "Kamvas 22 GEN3",
@@ -17458,7 +17544,7 @@
       "weight": 9.1,
       "length": 160,
       "diameter": 8.4,
-      "iaf": 3.7,
+      "iaf": 3.9,
       "iafSamples": 12,
       "rating": "EXCELLENT",
       "ratingRank": 0,
@@ -17479,126 +17565,162 @@
           {
             "unit": "WAP.0040",
             "value": 3,
-            "samples": 2,
+            "samples": 3,
             "source": "measured"
           },
           {
             "unit": "WAP.0069",
-            "value": 3,
-            "samples": 1,
+            "value": 3.1,
+            "samples": 2,
             "source": "measured"
           },
           {
-            "unit": "WAP.0030",
+            "unit": "WAP.0032",
+            "value": 3.2,
+            "samples": 3,
+            "source": "measured"
+          },
+          {
+            "unit": "WAP.0070",
             "value": 3.3,
             "samples": 2,
             "source": "measured"
           },
           {
-            "unit": "WAP.0032",
-            "value": 3.4,
+            "unit": "WAP.0030",
+            "value": 3.5,
+            "samples": 3,
+            "source": "measured"
+          },
+          {
+            "unit": "WAP.0072",
+            "value": 3.6,
+            "samples": 3,
+            "source": "measured"
+          },
+          {
+            "unit": "WAP.0053",
+            "value": 4.2,
             "samples": 2,
             "source": "measured"
           },
           {
             "unit": "WAP.0049",
-            "value": 3.5,
-            "samples": 1,
-            "source": "measured"
-          },
-          {
-            "unit": "WAP.0070",
-            "value": 3.5,
-            "samples": 1,
-            "source": "measured"
-          },
-          {
-            "unit": "WAP.0072",
-            "value": 3.8,
-            "samples": 2,
-            "source": "measured"
-          },
-          {
-            "unit": "WAP.0053",
-            "value": 4,
-            "samples": 1,
-            "source": "measured"
-          },
-          {
-            "unit": "WAP.0033",
             "value": 4.3,
             "samples": 2,
             "source": "measured"
           },
           {
-            "unit": "WAP.0071",
+            "unit": "WAP.0033",
+            "value": 4.4,
+            "samples": 3,
+            "source": "measured"
+          },
+          {
+            "unit": "WAP.0031",
             "value": 4.5,
-            "samples": 1,
+            "samples": 3,
             "source": "measured"
           },
           {
             "unit": "WAP.0039",
             "value": 4.5,
-            "samples": 1,
+            "samples": 3,
             "source": "measured"
           },
           {
-            "unit": "WAP.0031",
-            "value": 5,
+            "unit": "WAP.0071",
+            "value": 4.6,
             "samples": 2,
             "source": "measured"
           }
         ],
         "min": 3,
-        "max": 5,
-        "median": 3.7,
+        "max": 4.6,
+        "median": 3.9,
         "tier": "A",
-        "samples": 18
+        "samples": 31
       },
       "pressureMax": {
         "units": [
           {
-            "unit": "WAP.0040",
-            "value": 595,
+            "unit": "WAP.0069",
+            "value": 485,
             "samples": 1,
-            "source": "estimated"
+            "source": "measured"
+          },
+          {
+            "unit": "WAP.0070",
+            "value": 540,
+            "samples": 1,
+            "source": "measured"
           },
           {
             "unit": "WAP.0032",
-            "value": 597.2,
-            "samples": 1,
-            "source": "estimated"
+            "value": 586.4,
+            "samples": 2,
+            "source": "measured"
+          },
+          {
+            "unit": "WAP.0040",
+            "value": 610,
+            "samples": 2,
+            "source": "measured"
           },
           {
             "unit": "WAP.0039",
-            "value": 598,
+            "value": 612.5,
+            "samples": 2,
+            "source": "measured"
+          },
+          {
+            "unit": "WAP.0072",
+            "value": 622.6,
             "samples": 1,
-            "source": "estimated"
+            "source": "measured"
+          },
+          {
+            "unit": "WAP.0049",
+            "value": 630,
+            "samples": 1,
+            "source": "measured"
           },
           {
             "unit": "WAP.0031",
-            "value": 633.8,
+            "value": 635,
+            "samples": 2,
+            "source": "measured"
+          },
+          {
+            "unit": "WAP.0053",
+            "value": 643.1,
             "samples": 1,
-            "source": "estimated"
+            "source": "measured"
+          },
+          {
+            "unit": "WAP.0071",
+            "value": 650,
+            "samples": 1,
+            "source": "measured"
           },
           {
             "unit": "WAP.0030",
-            "value": 646.4,
-            "samples": 1,
-            "source": "estimated"
+            "value": 660.8,
+            "samples": 2,
+            "source": "measured"
           },
           {
             "unit": "WAP.0033",
-            "value": 702,
-            "samples": 1,
-            "source": "estimated"
+            "value": 725,
+            "samples": 2,
+            "source": "measured"
           }
         ],
-        "min": 595,
-        "max": 702,
-        "median": 615.9,
+        "min": 485,
+        "max": 725,
+        "median": 626.3,
         "tier": "S",
-        "samples": 6
+        "samples": 18
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.acp500",
       "includedWith": [
@@ -17835,7 +17957,7 @@
       "weight": 11.1,
       "length": 148.2,
       "diameter": 11.5,
-      "iaf": 9.9,
+      "iaf": 10.7,
       "iafSamples": 4,
       "rating": "OK",
       "ratingRank": 3,
@@ -17854,68 +17976,68 @@
       "pressureIaf": {
         "units": [
           {
-            "unit": "WAP.0037",
-            "value": 5.5,
-            "samples": 1,
+            "unit": "WAP.0036",
+            "value": 8.5,
+            "samples": 7,
             "source": "measured"
           },
           {
-            "unit": "WAP.0036",
-            "value": 8.1,
-            "samples": 3,
+            "unit": "WAP.0037",
+            "value": 8.9,
+            "samples": 7,
             "source": "measured"
           },
           {
             "unit": "WAP.0034",
-            "value": 11.7,
-            "samples": 4,
+            "value": 12.5,
+            "samples": 7,
             "source": "measured"
           },
           {
             "unit": "WAP.0035",
-            "value": 12.7,
-            "samples": 4,
+            "value": 12.9,
+            "samples": 7,
             "source": "measured"
           }
         ],
-        "min": 5.5,
-        "max": 12.7,
-        "median": 9.9,
-        "tier": "C",
-        "samples": 12
+        "min": 8.5,
+        "max": 12.9,
+        "median": 10.7,
+        "tier": "D",
+        "samples": 28
       },
       "pressureMax": {
         "units": [
           {
             "unit": "WAP.0035",
-            "value": 327.2,
-            "samples": 3,
-            "source": "estimated"
+            "value": 428.3,
+            "samples": 6,
+            "source": "measured"
           },
           {
             "unit": "WAP.0037",
-            "value": 329.2,
-            "samples": 3,
-            "source": "estimated"
-          },
-          {
-            "unit": "WAP.0034",
-            "value": 337.5,
-            "samples": 3,
-            "source": "estimated"
+            "value": 465,
+            "samples": 6,
+            "source": "measured"
           },
           {
             "unit": "WAP.0036",
-            "value": 363.2,
-            "samples": 3,
-            "source": "estimated"
+            "value": 477.5,
+            "samples": 6,
+            "source": "measured"
+          },
+          {
+            "unit": "WAP.0034",
+            "value": 532.5,
+            "samples": 6,
+            "source": "measured"
           }
         ],
-        "min": 327.2,
-        "max": 363.2,
-        "median": 333.4,
+        "min": 428.3,
+        "max": 532.5,
+        "median": 471.3,
         "tier": "A",
-        "samples": 12
+        "samples": 24
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.cp913",
       "includedWith": [
@@ -18053,7 +18175,7 @@
       "weight": 9.9,
       "length": 149.9,
       "diameter": 9.8,
-      "iaf": 9.3,
+      "iaf": 9.5,
       "iafSamples": 4,
       "rating": "OK",
       "ratingRank": 3,
@@ -18073,67 +18195,67 @@
         "units": [
           {
             "unit": "WAP.0010",
-            "value": 8,
-            "samples": 5,
+            "value": 8.1,
+            "samples": 8,
             "source": "measured"
           },
           {
             "unit": "WAP.0009",
-            "value": 9,
-            "samples": 5,
+            "value": 9.2,
+            "samples": 8,
             "source": "measured"
           },
           {
             "unit": "WAP.0011",
-            "value": 9.5,
-            "samples": 5,
+            "value": 9.8,
+            "samples": 8,
             "source": "measured"
           },
           {
             "unit": "WAP.0073",
-            "value": 9.6,
-            "samples": 4,
+            "value": 10,
+            "samples": 7,
             "source": "measured"
           }
         ],
-        "min": 8,
-        "max": 9.6,
-        "median": 9.3,
+        "min": 8.1,
+        "max": 10,
+        "median": 9.5,
         "tier": "C",
-        "samples": 19
+        "samples": 31
       },
       "pressureMax": {
         "units": [
           {
-            "unit": "WAP.0073",
-            "value": 199.4,
-            "samples": 3,
-            "source": "estimated"
+            "unit": "WAP.0010",
+            "value": 265,
+            "samples": 7,
+            "source": "measured"
           },
           {
-            "unit": "WAP.0010",
-            "value": 222.3,
-            "samples": 4,
-            "source": "estimated"
+            "unit": "WAP.0073",
+            "value": 312.5,
+            "samples": 6,
+            "source": "measured"
           },
           {
             "unit": "WAP.0011",
-            "value": 262.5,
-            "samples": 4,
-            "source": "estimated"
+            "value": 370,
+            "samples": 7,
+            "source": "measured"
           },
           {
             "unit": "WAP.0009",
-            "value": 307.5,
-            "samples": 4,
-            "source": "estimated"
+            "value": 395,
+            "samples": 7,
+            "source": "measured"
           }
         ],
-        "min": 199.4,
-        "max": 307.5,
-        "median": 242.4,
+        "min": 265,
+        "max": 395,
+        "median": 341.3,
         "tier": "B",
-        "samples": 15
+        "samples": 27
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.cp923",
       "includedWith": [
@@ -18281,8 +18403,8 @@
       "weight": 15,
       "length": 157,
       "diameter": 15,
-      "iaf": 3.8,
-      "iafSamples": 7,
+      "iaf": 3.7,
+      "iafSamples": 8,
       "rating": "EXCELLENT",
       "ratingRank": 0,
       "ratedSince": "2026-11-13",
@@ -18300,9 +18422,15 @@
       "pressureIaf": {
         "units": [
           {
+            "unit": "WAP.0084",
+            "value": 2.9,
+            "samples": 1,
+            "source": "measured"
+          },
+          {
             "unit": "WAP.0005",
-            "value": 3.1,
-            "samples": 3,
+            "value": 3.2,
+            "samples": 4,
             "source": "measured"
           },
           {
@@ -18313,8 +18441,8 @@
           },
           {
             "unit": "WAP.0050",
-            "value": 3.4,
-            "samples": 2,
+            "value": 3.5,
+            "samples": 3,
             "source": "measured"
           },
           {
@@ -18330,74 +18458,80 @@
             "source": "measured"
           },
           {
-            "unit": "WAP.0047",
-            "value": 4,
-            "samples": 3,
+            "unit": "WAP.0001",
+            "value": 3.9,
+            "samples": 4,
             "source": "measured"
           },
           {
-            "unit": "WAP.0001",
+            "unit": "WAP.0047",
             "value": 4.1,
-            "samples": 3,
+            "samples": 4,
             "source": "measured"
           }
         ],
-        "min": 3.1,
+        "min": 2.9,
         "max": 4.1,
-        "median": 3.8,
+        "median": 3.7,
         "tier": "A",
-        "samples": 19
+        "samples": 24
       },
       "pressureMax": {
         "units": [
           {
             "unit": "WAP.0005",
-            "value": 692.3,
-            "samples": 2,
-            "source": "estimated"
+            "value": 680,
+            "samples": 3,
+            "source": "measured"
           },
           {
             "unit": "WAP.0038",
-            "value": 706.8,
+            "value": 715,
             "samples": 2,
-            "source": "estimated"
-          },
-          {
-            "unit": "WAP.0003",
-            "value": 719.9,
-            "samples": 2,
-            "source": "estimated"
+            "source": "measured"
           },
           {
             "unit": "WAP.0001",
-            "value": 734.5,
+            "value": 725,
+            "samples": 3,
+            "source": "measured"
+          },
+          {
+            "unit": "WAP.0003",
+            "value": 727.5,
             "samples": 2,
-            "source": "estimated"
+            "source": "measured"
           },
           {
             "unit": "WAP.0047",
-            "value": 789.6,
-            "samples": 2,
-            "source": "estimated"
+            "value": 795,
+            "samples": 3,
+            "source": "measured"
           },
           {
             "unit": "WAP.0050",
-            "value": 838.6,
-            "samples": 1,
-            "source": "estimated"
+            "value": 835,
+            "samples": 2,
+            "source": "measured"
           },
           {
             "unit": "WAP.0002",
-            "value": 882.8,
+            "value": 885,
             "samples": 1,
-            "source": "estimated"
+            "source": "measured"
+          },
+          {
+            "unit": "WAP.0084",
+            "value": 1118.8,
+            "samples": 1,
+            "source": "measured"
           }
         ],
-        "min": 692.3,
-        "max": 882.8,
-        "median": 734.5,
-        "tier": "S+",
-        "samples": 12
+        "min": 680,
+        "max": 1118.8,
+        "median": 761.3,
+        "tier": "S",
+        "samples": 17
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.kp504e",
       "includedWith": [
@@ -18675,7 +18809,7 @@
       "weight": 11,
       "length": 139,
       "diameter": 12,
-      "iaf": 5.8,
+      "iaf": 6.8,
       "iafSamples": 4,
       "rating": "OK",
       "ratingRank": 3,
@@ -18701,8 +18835,8 @@
           },
           {
             "unit": "WAP.0007",
-            "value": 3.3,
-            "samples": 1,
+            "value": 5.3,
+            "samples": 2,
             "source": "measured"
           },
           {
@@ -18720,35 +18854,35 @@
         ],
         "min": 2.8,
         "max": 12.9,
-        "median": 5.8,
-        "tier": "B",
-        "samples": 6
+        "median": 6.8,
+        "tier": "C",
+        "samples": 7
       },
       "pressureMax": {
         "units": [
           {
             "unit": "WAP.0007",
-            "value": 404,
+            "value": 410,
             "samples": 1,
-            "source": "estimated"
+            "source": "measured"
           },
           {
             "unit": "WAP.0006",
-            "value": 433.6,
+            "value": 435,
             "samples": 1,
-            "source": "estimated"
+            "source": "measured"
           },
           {
             "unit": "WAP.0008",
-            "value": 609.8,
+            "value": 615,
             "samples": 1,
-            "source": "estimated"
+            "source": "measured"
           }
         ],
-        "min": 404,
-        "max": 609.8,
-        "median": 433.6,
-        "tier": "S",
+        "min": 410,
+        "max": 615,
+        "median": 435,
+        "tier": "A",
         "samples": 3
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.lp1100k",
@@ -18869,27 +19003,27 @@
         "units": [
           {
             "unit": "WAP.0029",
-            "value": 408.9,
+            "value": 415,
             "samples": 1,
-            "source": "estimated"
-          },
-          {
-            "unit": "WAP.0028",
-            "value": 422.9,
-            "samples": 1,
-            "source": "estimated"
+            "source": "measured"
           },
           {
             "unit": "WAP.0027",
-            "value": 444.3,
+            "value": 450,
             "samples": 1,
-            "source": "estimated"
+            "source": "measured"
+          },
+          {
+            "unit": "WAP.0028",
+            "value": 450,
+            "samples": 1,
+            "source": "measured"
           }
         ],
-        "min": 408.9,
-        "max": 444.3,
-        "median": 422.9,
-        "tier": "S",
+        "min": 415,
+        "max": 450,
+        "median": 450,
+        "tier": "A",
         "samples": 3
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/wacom.pen.lp190k",
@@ -19024,28 +19158,28 @@
       "pressureMax": {
         "units": [
           {
-            "unit": "XEP.0005",
-            "value": 352.8,
+            "unit": "XEP.0002",
+            "value": 355,
             "samples": 1,
-            "source": "estimated"
+            "source": "measured"
           },
           {
-            "unit": "XEP.0002",
-            "value": 353.9,
+            "unit": "XEP.0005",
+            "value": 355,
             "samples": 1,
-            "source": "estimated"
+            "source": "measured"
           },
           {
             "unit": "XEP.0007",
-            "value": 463.6,
+            "value": 470,
             "samples": 1,
-            "source": "estimated"
+            "source": "measured"
           }
         ],
-        "min": 352.8,
-        "max": 463.6,
-        "median": 353.9,
-        "tier": "A",
+        "min": 355,
+        "max": 470,
+        "median": 355,
+        "tier": "B",
         "samples": 3
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xencelabs.pen.3buttonv2",
@@ -19156,33 +19290,33 @@
         "units": [
           {
             "unit": "XPP.0004",
-            "value": 250.4,
+            "value": 255,
             "samples": 2,
-            "source": "estimated"
+            "source": "measured"
           },
           {
             "unit": "XPP.0005",
-            "value": 257.8,
+            "value": 262.5,
             "samples": 2,
-            "source": "estimated"
+            "source": "measured"
           },
           {
             "unit": "XPP.0006",
-            "value": 260.8,
+            "value": 262.5,
             "samples": 2,
-            "source": "estimated"
+            "source": "measured"
           },
           {
             "unit": "XPP.0020",
-            "value": 335,
+            "value": 340,
             "samples": 1,
-            "source": "estimated"
+            "source": "measured"
           }
         ],
-        "min": 250.4,
-        "max": 335,
-        "median": 259.3,
-        "tier": "B",
+        "min": 255,
+        "max": 340,
+        "median": 262.5,
+        "tier": "C",
         "samples": 7
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.p05",
@@ -19305,16 +19439,16 @@
         "units": [
           {
             "unit": "XPP.0016",
-            "value": 420,
-            "samples": 1,
+            "value": 370,
+            "samples": 3,
             "source": "measured"
           }
         ],
-        "min": 420,
-        "max": 420,
-        "median": 420,
-        "tier": "S",
-        "samples": 1
+        "min": 370,
+        "max": 370,
+        "median": 370,
+        "tier": "B",
+        "samples": 3
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd04b",
       "includedWith": [
@@ -19436,47 +19570,47 @@
       "pressureMax": {
         "units": [
           {
+            "unit": "XPP.0002",
+            "value": 275,
+            "samples": 3,
+            "source": "measured"
+          },
+          {
             "unit": "XPP.0017",
-            "value": 380,
-            "samples": 1,
+            "value": 355,
+            "samples": 2,
             "source": "measured"
           },
           {
             "unit": "XPP.0015",
             "value": 390,
-            "samples": 1,
-            "source": "measured"
-          },
-          {
-            "unit": "XPP.0002",
-            "value": 450,
-            "samples": 1,
+            "samples": 3,
             "source": "measured"
           },
           {
             "unit": "XPP.0013",
-            "value": 490,
-            "samples": 1,
+            "value": 390,
+            "samples": 3,
             "source": "measured"
           },
           {
             "unit": "XPP.0001",
-            "value": 620,
-            "samples": 1,
+            "value": 440,
+            "samples": 3,
             "source": "measured"
           },
           {
             "unit": "XPP.0003",
-            "value": 760,
-            "samples": 1,
+            "value": 490,
+            "samples": 3,
             "source": "measured"
           }
         ],
-        "min": 380,
-        "max": 760,
-        "median": 470,
-        "tier": "S",
-        "samples": 6
+        "min": 275,
+        "max": 490,
+        "median": 390,
+        "tier": "B",
+        "samples": 17
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd21",
       "includedWith": [
@@ -19669,16 +19803,16 @@
         "units": [
           {
             "unit": "XPP.0007",
-            "value": 290,
-            "samples": 1,
+            "value": 250,
+            "samples": 3,
             "source": "measured"
           }
         ],
-        "min": 290,
-        "max": 290,
-        "median": 290,
-        "tier": "B",
-        "samples": 1
+        "min": 250,
+        "max": 250,
+        "median": 250,
+        "tier": "C",
+        "samples": 3
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd22",
       "includedWith": [
@@ -19858,35 +19992,35 @@
       "pressureMax": {
         "units": [
           {
-            "unit": "XPP.0014",
-            "value": 290,
-            "samples": 1,
+            "unit": "XPP.0008",
+            "value": 280,
+            "samples": 3,
             "source": "measured"
           },
           {
-            "unit": "XPP.0008",
-            "value": 319,
-            "samples": 1,
+            "unit": "XPP.0014",
+            "value": 290,
+            "samples": 3,
             "source": "measured"
           },
           {
             "unit": "XPP.0019",
-            "value": 415,
-            "samples": 1,
+            "value": 377.5,
+            "samples": 2,
             "source": "measured"
           },
           {
             "unit": "XPP.0012",
-            "value": 420,
-            "samples": 1,
+            "value": 415,
+            "samples": 3,
             "source": "measured"
           }
         ],
-        "min": 290,
-        "max": 420,
-        "median": 367,
-        "tier": "A",
-        "samples": 4
+        "min": 280,
+        "max": 415,
+        "median": 333.8,
+        "tier": "B",
+        "samples": 11
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd51",
       "includedWith": [
@@ -20099,7 +20233,7 @@
         "min": 360,
         "max": 440,
         "median": 395,
-        "tier": "A",
+        "tier": "B",
         "samples": 4
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd52",
@@ -20220,33 +20354,33 @@
         "units": [
           {
             "unit": "XPP.0010",
-            "value": 340.3,
+            "value": 345,
             "samples": 2,
-            "source": "estimated"
+            "source": "measured"
           },
           {
             "unit": "XPP.0011",
-            "value": 387.8,
+            "value": 392.5,
             "samples": 2,
-            "source": "estimated"
+            "source": "measured"
           },
           {
             "unit": "XPP.0018",
-            "value": 389.4,
+            "value": 395,
             "samples": 1,
-            "source": "estimated"
+            "source": "measured"
           },
           {
             "unit": "XPP.0009",
-            "value": 391.2,
+            "value": 397.5,
             "samples": 2,
-            "source": "estimated"
+            "source": "measured"
           }
         ],
-        "min": 340.3,
-        "max": 391.2,
-        "median": 388.6,
-        "tier": "A",
+        "min": 345,
+        "max": 397.5,
+        "median": 393.8,
+        "tier": "B",
         "samples": 7
       },
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.ph10b",
@@ -20367,6 +20501,16 @@
       "pressureMax": null,
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.pen.pd21d",
       "includedWith": [
+        {
+          "id": "xppen.tablet.cpbd180uh",
+          "name": "Artist Pro 19 (Gen 2) Touch",
+          "modelId": "CPBD180UH",
+          "year": 2026,
+          "type": "PENDISPLAY",
+          "status": null,
+          "rating": null,
+          "recommended": false
+        },
         {
           "id": "xppen.tablet.md140qh",
           "name": "Artist Ultra 14",
@@ -20995,6 +21139,16 @@
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/huion.tabletfamily.huion_kamvasgen3",
       "members": [
         {
+          "id": "huion.tablet.gs1163",
+          "name": "Kamvas 12 (Gen 3)",
+          "modelId": "GS1163",
+          "year": 2026,
+          "type": "PENDISPLAY",
+          "status": null,
+          "rating": null,
+          "recommended": false
+        },
+        {
           "id": "huion.tablet.gs2203",
           "name": "Kamvas 22 GEN3",
           "modelId": "GS2203",
@@ -21082,6 +21236,16 @@
       "name": "XP-Pen Artist Pro Gen2 2023 series",
       "explorerUrl": "https://thesevenpens.github.io/DrawTabDataExplorer/entity/xppen.tabletfamily.xppen_artistprogen2_2023",
       "members": [
+        {
+          "id": "xppen.tablet.cpbd180uh",
+          "name": "Artist Pro 19 (Gen 2) Touch",
+          "modelId": "CPBD180UH",
+          "year": 2026,
+          "type": "PENDISPLAY",
+          "status": null,
+          "rating": null,
+          "recommended": false
+        },
         {
           "id": "xppen.tablet.md180uh",
           "name": "Artist Pro 19 GEN2",
@@ -21732,7 +21896,7 @@
     }
   ],
   "familyCoverage": {
-    "tablets": 422,
+    "tablets": 424,
     "withoutFamily": 116
   },
   "issues": [],

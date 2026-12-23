@@ -1,15 +1,14 @@
 <script lang="ts">
 	// One pen's IAF or max pressure: the pens Seven tested as dots over a thin
 	// tier strip, with the median marked and labelled.
-	import { PRESSURE_BANDS, PRESSURE_DEF, PRESSURE_TITLE, type PressureMetric, type PressureRange } from './catalog';
+	import { PRESSURE_DEF, PRESSURE_TITLE, type PressureMetric, type PressureRange, type PressureTier } from './catalog';
 
-	let { metric, data }: { metric: PressureMetric; data: PressureRange | null } = $props();
+	let { metric, data, bands }: { metric: PressureMetric; data: PressureRange | null; bands: PressureTier[] } = $props();
 
 	const DOMAIN = { IAF: 15, MAX: 1000 };
 	const top = $derived(DOMAIN[metric]);
 	const x = (v: number) => (Math.min(Math.max(v, 0), top) / top) * 100;
 	const pct = (v: number) => `${x(v)}%`;
-	const bands = $derived(PRESSURE_BANDS[metric]);
 	const fmt = (v: number) => `${v} gf`;
 
 	// Stack dots that would overlap, so every pen stays visible.
