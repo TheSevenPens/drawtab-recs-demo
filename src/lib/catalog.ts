@@ -106,28 +106,13 @@ export interface PressureRange {
 	samples: number;
 }
 export type PressureMetric = 'IAF' | 'MAX';
-/** Tier bands, same as the Explorer's src/lib/bands.ts and the 7P Demos ranking
- * pages: letters only. Lower IAF is better; for max pressure the sweet spot is 400–900 gf. */
-export const PRESSURE_BANDS: Record<PressureMetric, { lo: number; hi: number | null; tier: string }[]> = {
-	IAF: [
-		{ lo: 0, hi: 1, tier: 'S+' },
-		{ lo: 1, hi: 2, tier: 'S' },
-		{ lo: 2, hi: 4, tier: 'A' },
-		{ lo: 4, hi: 6, tier: 'B' },
-		{ lo: 6, hi: 10, tier: 'C' },
-		{ lo: 10, hi: 13, tier: 'D' },
-		{ lo: 13, hi: null, tier: 'F' }
-	],
-	MAX: [
-		{ lo: 0, hi: 100, tier: 'D' },
-		{ lo: 100, hi: 200, tier: 'C' },
-		{ lo: 200, hi: 300, tier: 'B' },
-		{ lo: 300, hi: 400, tier: 'A' },
-		{ lo: 400, hi: 700, tier: 'S' },
-		{ lo: 700, hi: 900, tier: 'S+' },
-		{ lo: 900, hi: null, tier: 'X' }
-	]
-};
+/** One letter tier: `lo` is included, `hi` is not (null: no upper limit). The
+ * limits come from DrawTabData through the catalog; never define them here. */
+export interface PressureTier {
+	lo: number;
+	hi: number | null;
+	tier: string;
+}
 export const PRESSURE_TITLE: Record<PressureMetric, string> = { IAF: 'initial activation force (IAF)', MAX: 'maximum pressure' };
 export const PRESSURE_DEF: Record<PressureMetric, string> = {
 	IAF: 'The lowest physical force at which the pen reports non-zero pressure (above 0%). Lower is better.',
@@ -195,6 +180,7 @@ export interface Catalog {
 	familyCoverage: { tablets: number; withoutFamily: number };
 	source: { drawTabDataCommit: string | null; schemaVersion: string | null };
 	ratingScale: string[];
+	pressureTiers: Record<PressureMetric, PressureTier[]>;
 	items: Item[];
 	issues: { page: string; label: string; issue: string }[];
 	notCovered: { page: string; label: string; why: string }[];

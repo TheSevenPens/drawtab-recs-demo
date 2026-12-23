@@ -47,6 +47,10 @@ export function checkCatalog(c) {
     if (rated === 0) problems.push("no tablet has a rating (DrawTabData data/recommendations missing?)");
   }
 
+  for (const metric of ["IAF", "MAX"]) {
+    if (!c.pressureTiers?.[metric]?.length) problems.push(`pressureTiers.${metric} is missing (DrawTabData data/reference/pressure-tiers.json)`);
+  }
+
   if (!Array.isArray(c.issues)) problems.push("issues is not a list");
   else for (const i of c.issues) problems.push(`build-data issue: [${i.page}] ${i.label}: ${i.issue}`);
 

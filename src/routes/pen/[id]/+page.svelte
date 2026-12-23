@@ -139,7 +139,7 @@
 
 		<section aria-labelledby="p-pressure">
 			<h2 id="p-pressure">pressure</h2>
-			<PressureSection pen={p} />
+			<PressureSection pen={p} tiers={data.catalog.pressureTiers} />
 		</section>
 
 		{#if peers.length}

@@ -80,6 +80,8 @@ The output is in `build/`. Every recommendation gets its own page at
 - DrawTabData `data/prices/<BRAND>-prices.json`: dated price observations,
   imported from the price workbook by DrawTabData `scripts/import-prices.py`
   (see `docs/PRICES.md`).
+- DrawTabData `data/reference/pressure-tiers.json`: the IAF and max pressure
+  tiers (see `docs/PRESSURE-TIERS.md`). The app never defines its own.
 - `recs/app-recs.json`: what isn't a DrawTabData entity yet: family
   recommendations (iPad, Galaxy Tab S, …), "also sold as" names and rating
   label aliases.

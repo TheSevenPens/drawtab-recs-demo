@@ -71,12 +71,17 @@ function estimateMax(recs) {
   if (c !== null && d !== null && c < d) return (c + d) / 2;
   return c === null && d !== null ? d : null;
 }
-// Tier bands, same as the Explorer's src/lib/bands.ts and the 7P Demos ranking pages.
-const BANDS = {
-  IAF: [[0, 1, "S+"], [1, 2, "S"], [2, 4, "A"], [4, 6, "B"], [6, 10, "C"], [10, 13, "D"], [13, null, "F"]],
-  MAX: [[0, 100, "D"], [100, 200, "C"], [200, 300, "B"], [300, 400, "A"], [400, 700, "S"], [700, 900, "S+"], [900, null, "X"]],
-};
-const tierOf = (metric, v) => BANDS[metric].find(([lo, hi]) => v >= lo && (hi === null || v < hi))?.[2] ?? null;
+// The letter tiers are DrawTabData reference data (docs/PRESSURE-TIERS.md):
+// never define a limit here. The catalog carries them for the pressure charts.
+const tiersFile = path.join(dataDir, "reference", "pressure-tiers.json");
+if (!fs.existsSync(tiersFile)) {
+  console.error(`${tiersFile} is missing. Update your DrawTabData clone.`);
+  process.exit(1);
+}
+const pressureTiers = Object.fromEntries(
+  readJson(tiersFile).PressureTiers.map((s) => [s.Metric, s.Tiers.map((t) => ({ lo: t.Min, hi: t.Max, tier: t.Label }))]),
+);
+const tierOf = (metric, v) => pressureTiers[metric].find((t) => v >= t.lo && (t.hi === null || v < t.hi))?.tier ?? null;
 const round1 = (v) => Math.round(v * 10) / 10;
 function pressureFor(pid, metric) {
   const est = metric === "IAF" ? estimateIaf : estimateMax;
@@ -494,6 +499,7 @@ const out = {
   builtAt: new Date().toISOString(),
   source: { drawTabDataCommit: commit, schemaVersion: version.schemaVersion ?? null },
   ratingScale,
+  pressureTiers,
   items,
   pens: penOut,
   families: familyOut,
